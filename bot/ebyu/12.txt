@@ -1,0 +1,5428 @@
+{
+  "took": 24,
+  "timed_out": false,
+  "_shards": {
+    "total": 5,
+    "successful": 5,
+    "skipped": 0,
+    "failed": 0
+  },
+  "hits": {
+    "total": 1131,
+    "max_score": 0.04449988,
+    "hits": [
+      {
+        "_index": "search",
+        "_type": "Araştırmacılar",
+        "_id": "USR_1728",
+        "_score": 0.0348104,
+        "_source": {
+          "languagename_primary": [
+            "İngilizce (B2 Orta Üstü)"
+          ],
+          "facultyname_secondary": "Sağlık Bilimleri Fakültesi",
+          "enddate_year": null,
+          "office": "sağlık  bilimleri fakültesi",
+          "reference_primary": {
+            "FacultyName": "Sağlık Bilimleri Fakültesi",
+            "FullName": "GÜLSÜM GÜNDOĞDU",
+            "Title": "Dr.Öğr.Üyesi",
+            "DepartmentName": "Ebelik Bölümü",
+            "FormatedFullNameForSearch": "gülsüm gündoğdu",
+            "ProgramName": "Ebelik Anabilim Dalı",
+            "DefaultReference": "Dr.Öğr.Üyesi GÜLSÜM GÜNDOĞDU, Sağlık Bilimleri Fakültesi, Ebelik Bölümü"
+          },
+          "type": "User",
+          "isdeleted": false,
+          "countryname_secondary": [
+            "Turkey"
+          ],
+          "languagename_secondary": [
+            "English (B2 Upper Intermediate)"
+          ],
+          "typeid": 21,
+          "id": "1728",
+          "reference_secondary": {
+            "FacultyName": "Sağlık Bilimleri Fakültesi",
+            "FullName": "GÜLSÜM GÜNDOĞDU",
+            "Title": "Asst. Prof.",
+            "DepartmentName": "Ebelik Bölümü",
+            "FormatedFullNameForSearch": "gülsüm gündoğdu",
+            "ProgramName": "Ebelik Anabilim Dalı",
+            "DefaultReference": "Asst. Prof. GÜLSÜM GÜNDOĞDU, Sağlık Bilimleri Fakültesi, Ebelik Bölümü"
+          },
+          "fullnamewithtitleforsearch": "Dr.Öğr.Üyesi Gülsüm Gündoğdu",
+          "title_order": 3,
+          "facultyname_primary": "Sağlık Bilimleri Fakültesi",
+          "subtype_primary": "Dr.Öğr.Üyesi",
+          "wostopic": [
+            {
+              "Id": 20,
+              "Name": {
+                "Secondary": "Clinical Medicine (MED)",
+                "Current": "Klinik Tıp (MED)",
+                "Primary": "Klinik Tıp (MED)"
+              }
+            },
+            {
+              "Id": 210,
+              "Name": {
+                "Secondary": "CLINICAL MEDICINE",
+                "Current": "Klinik Tıp",
+                "Primary": "Klinik Tıp"
+              }
+            },
+            {
+              "Id": 2133,
+              "Name": {
+                "Secondary": "NURSING",
+                "Current": "HEMŞİRELİK",
+                "Primary": "HEMŞİRELİK"
+              }
+            },
+            {
+              "Id": 2134,
+              "Name": {
+                "Secondary": "OBSTETRICS & GYNECOLOGY",
+                "Current": "KADIN HASTALIKLARI & DOĞUM",
+                "Primary": "KADIN HASTALIKLARI & DOĞUM"
+              }
+            },
+            {
+              "Id": 2139,
+              "Name": {
+                "Secondary": "PEDIATRICS",
+                "Current": "PEDİATRİ",
+                "Primary": "PEDİATRİ"
+              }
+            }
+          ],
+          "networkuserid": 12001728,
+          "corporatename_secondary": "Erzincan Binali Yildirim University",
+          "subtype_secondary": "Assistant Professor",
+          "enddate": null,
+          "birthplace": "Diğer",
+          "corporatename_primary": "Erzincan Binali Yıldırım Üniversitesi",
+          "educationcountryname_primary": [
+            "Türkiye"
+          ],
+          "name": "GÜLSÜM",
+          "title_secondary": "Assistant Professor",
+          "fullnamewithtitle_secondary": "Asst. Prof. GÜLSÜM GÜNDOĞDU",
+          "begindate_month": null,
+          "programname_primary": "Ebelik Anabilim Dalı",
+          "begindate_year": null,
+          "title_primary": "Dr.Öğr.Üyesi",
+          "begindate": null,
+          "countryname_primary": [
+            "Türkiye"
+          ],
+          "educationcountryname_secondary": [
+            "Turkey"
+          ],
+          "surname": "GÜNDOĞDU",
+          "@version": "1",
+          "fullnamewithtitle_primary": "Dr.Öğr.Üyesi GÜLSÜM GÜNDOĞDU",
+          "enddate_month": null,
+          "departmentname_primary": "Ebelik Bölümü",
+          "departmentname_secondary": "Ebelik Bölümü",
+          "@timestamp": "2022-03-24T19:29:00.291Z",
+          "programname_secondary": "Ebelik Anabilim Dalı"
+        }
+      },
+      {
+        "_index": "search",
+        "_type": "Araştırmacılar",
+        "_id": "USR_2114",
+        "_score": 0.0348104,
+        "_source": {
+          "languagename_primary": [],
+          "facultyname_secondary": "Sağlık Bilimleri Fakültesi",
+          "enddate_year": null,
+          "office": null,
+          "reference_primary": {
+            "FacultyName": "Sağlık Bilimleri Fakültesi",
+            "FullName": "MİHRİCAN KAÇAR",
+            "Title": "Arş.Gör.",
+            "DepartmentName": "Beslenme ve Diyetetik Bölümü",
+            "FormatedFullNameForSearch": "mihrican kaçar",
+            "ProgramName": "Toplu Beslenme Sistemleri Anabilim Dalı",
+            "DefaultReference": "Arş.Gör. MİHRİCAN KAÇAR, Sağlık Bilimleri Fakültesi, Beslenme ve Diyetetik Bölümü"
+          },
+          "type": "User",
+          "isdeleted": false,
+          "countryname_secondary": [
+            "Turkey"
+          ],
+          "languagename_secondary": [],
+          "typeid": 21,
+          "id": "2114",
+          "reference_secondary": {
+            "FacultyName": "Sağlık Bilimleri Fakültesi",
+            "FullName": "MİHRİCAN KAÇAR",
+            "Title": "Res. Asst.",
+            "DepartmentName": "Beslenme ve Diyetetik Bölümü",
+            "FormatedFullNameForSearch": "mihrican kaçar",
+            "ProgramName": "Toplu Beslenme Sistemleri Anabilim Dalı",
+            "DefaultReference": "Res. Asst. MİHRİCAN KAÇAR, Sağlık Bilimleri Fakültesi, Beslenme ve Diyetetik Bölümü"
+          },
+          "fullnamewithtitleforsearch": "Arş.Gör. Mİhrİcan Kaçar",
+          "title_order": 11,
+          "facultyname_primary": "Sağlık Bilimleri Fakültesi",
+          "subtype_primary": "Araştırma Görevlisi",
+          "wostopic": [
+            {
+              "Id": 40,
+              "Name": {
+                "Secondary": "Natural Sciences (SCI)",
+                "Current": "Temel Bilimler (SCI)",
+                "Primary": "Temel Bilimler (SCI)"
+              }
+            }
+          ],
+          "networkuserid": 12002114,
+          "corporatename_secondary": "Erzincan Binali Yildirim University",
+          "subtype_secondary": "Research Assistant",
+          "enddate": null,
+          "birthplace": "Mersin",
+          "corporatename_primary": "Erzincan Binali Yıldırım Üniversitesi",
+          "educationcountryname_primary": [
+            "Türkiye"
+          ],
+          "name": "MİHRİCAN",
+          "title_secondary": "Research Assistant",
+          "fullnamewithtitle_secondary": "Res. Asst. MİHRİCAN KAÇAR",
+          "begindate_month": null,
+          "programname_primary": "Toplu Beslenme Sistemleri Anabilim Dalı",
+          "begindate_year": null,
+          "title_primary": "Araştırma Görevlisi",
+          "begindate": null,
+          "countryname_primary": [
+            "Türkiye"
+          ],
+          "educationcountryname_secondary": [
+            "Turkey"
+          ],
+          "surname": "KAÇAR",
+          "@version": "1",
+          "fullnamewithtitle_primary": "Arş.Gör. MİHRİCAN KAÇAR",
+          "enddate_month": null,
+          "departmentname_primary": "Beslenme ve Diyetetik Bölümü",
+          "departmentname_secondary": "Beslenme ve Diyetetik Bölümü",
+          "@timestamp": "2022-03-25T15:29:00.295Z",
+          "programname_secondary": "Toplu Beslenme Sistemleri Anabilim Dalı"
+        }
+      },
+      {
+        "_index": "search",
+        "_type": "Araştırmacılar",
+        "_id": "USR_100025",
+        "_score": 0.0348104,
+        "_source": {
+          "languagename_primary": [
+            "İngilizce (B2 Orta Üstü)"
+          ],
+          "facultyname_secondary": "Eğitim Fakültesi",
+          "enddate_year": null,
+          "office": null,
+          "reference_primary": {
+            "FacultyName": "Eğitim Fakültesi",
+            "FullName": "OĞUZ KAAN ESENTÜRK",
+            "Title": "Dr.Öğr.Üyesi",
+            "DepartmentName": "Beden Eğitimi ve Spor Bölümü",
+            "FormatedFullNameForSearch": "oğuz kaan esentürk",
+            "ProgramName": "Beden Eğitimi ve Spor Eğitimi Anabilim Dalı",
+            "DefaultReference": "Dr.Öğr.Üyesi OĞUZ KAAN ESENTÜRK, Eğitim Fakültesi, Beden Eğitimi ve Spor Bölümü"
+          },
+          "type": "User",
+          "isdeleted": false,
+          "countryname_secondary": [
+            "Turkey"
+          ],
+          "languagename_secondary": [
+            "English (B2 Upper Intermediate)"
+          ],
+          "typeid": 21,
+          "id": "100025",
+          "reference_secondary": {
+            "FacultyName": "Eğitim Fakültesi",
+            "FullName": "OĞUZ KAAN ESENTÜRK",
+            "Title": "Asst. Prof.",
+            "DepartmentName": "Beden Eğitimi ve Spor Bölümü",
+            "FormatedFullNameForSearch": "oğuz kaan esentürk",
+            "ProgramName": "Beden Eğitimi ve Spor Eğitimi Anabilim Dalı",
+            "DefaultReference": "Asst. Prof. OĞUZ KAAN ESENTÜRK, Eğitim Fakültesi, Beden Eğitimi ve Spor Bölümü"
+          },
+          "fullnamewithtitleforsearch": "Dr.Öğr.Üyesi Oğuz Kaan Esentürk",
+          "title_order": 3,
+          "facultyname_primary": "Eğitim Fakültesi",
+          "subtype_primary": "Dr.Öğr.Üyesi",
+          "wostopic": [
+            {
+              "Id": 7202,
+              "Name": {
+                "Secondary": "SPORT SCIENCES",
+                "Current": "SPOR BİLİMLERİ",
+                "Primary": "SPOR BİLİMLERİ"
+              }
+            }
+          ],
+          "networkuserid": 12100025,
+          "corporatename_secondary": "Erzincan Binali Yildirim University",
+          "subtype_secondary": "Assistant Professor",
+          "enddate": null,
+          "birthplace": "Ordu",
+          "corporatename_primary": "Erzincan Binali Yıldırım Üniversitesi",
+          "educationcountryname_primary": [
+            "Türkiye"
+          ],
+          "name": "OĞUZ KAAN",
+          "title_secondary": "Assistant Professor",
+          "fullnamewithtitle_secondary": "Asst. Prof. OĞUZ KAAN ESENTÜRK",
+          "begindate_month": null,
+          "programname_primary": "Beden Eğitimi ve Spor Eğitimi Anabilim Dalı",
+          "begindate_year": null,
+          "title_primary": "Dr.Öğr.Üyesi",
+          "begindate": null,
+          "countryname_primary": [
+            "Türkiye"
+          ],
+          "educationcountryname_secondary": [
+            "Turkey"
+          ],
+          "surname": "ESENTÜRK",
+          "@version": "1",
+          "fullnamewithtitle_primary": "Dr.Öğr.Üyesi OĞUZ KAAN ESENTÜRK",
+          "enddate_month": null,
+          "departmentname_primary": "Beden Eğitimi ve Spor Bölümü",
+          "departmentname_secondary": "Beden Eğitimi ve Spor Bölümü",
+          "@timestamp": "2022-04-26T15:29:00.267Z",
+          "programname_secondary": "Beden Eğitimi ve Spor Eğitimi Anabilim Dalı"
+        }
+      },
+      {
+        "_index": "search",
+        "_type": "Araştırmacılar",
+        "_id": "USR_1425",
+        "_score": 0.0348104,
+        "_source": {
+          "languagename_primary": [
+            "Almanca (A2 Temel)",
+            "İngilizce (B2 Orta Üstü)"
+          ],
+          "facultyname_secondary": "Mühendislik-Mimarlık Fakültesi",
+          "enddate_year": null,
+          "office": "C1-Z34",
+          "reference_primary": {
+            "FacultyName": "Mühendislik-Mimarlık Fakültesi",
+            "FullName": "MEHMET KÜRŞAT ÖKSÜZ",
+            "Title": "Dr.Öğr.Üyesi",
+            "DepartmentName": "Bilgisayar Mühendisliği Bölümü",
+            "FormatedFullNameForSearch": "mehmet kürşat öksüz",
+            "ProgramName": "Bilgisayar Bilimleri Anabilim Dalı",
+            "DefaultReference": "Dr.Öğr.Üyesi MEHMET KÜRŞAT ÖKSÜZ, Mühendislik-Mimarlık Fakültesi, Bilgisayar Mühendisliği Bölümü"
+          },
+          "type": "User",
+          "isdeleted": false,
+          "countryname_secondary": [
+            "Turkey"
+          ],
+          "languagename_secondary": [
+            "English (B2 Upper Intermediate)",
+            "German (A2 Elementary)"
+          ],
+          "typeid": 21,
+          "id": "1425",
+          "reference_secondary": {
+            "FacultyName": "Mühendislik-Mimarlık Fakültesi",
+            "FullName": "MEHMET KÜRŞAT ÖKSÜZ",
+            "Title": "Asst. Prof.",
+            "DepartmentName": "Bilgisayar Mühendisliği Bölümü",
+            "FormatedFullNameForSearch": "mehmet kürşat öksüz",
+            "ProgramName": "Bilgisayar Bilimleri Anabilim Dalı",
+            "DefaultReference": "Asst. Prof. MEHMET KÜRŞAT ÖKSÜZ, Mühendislik-Mimarlık Fakültesi, Bilgisayar Mühendisliği Bölümü"
+          },
+          "fullnamewithtitleforsearch": "Dr.Öğr.Üyesi Mehmet Kürşat Öksüz",
+          "title_order": 3,
+          "facultyname_primary": "Mühendislik-Mimarlık Fakültesi",
+          "subtype_primary": "Dr.Öğr.Üyesi",
+          "wostopic": [
+            {
+              "Id": 30,
+              "Name": {
+                "Secondary": "Engineering, Computing & Technology (ENG)",
+                "Current": "Mühendislik, Bilişim ve Teknoloji (ENG)",
+                "Primary": "Mühendislik, Bilişim ve Teknoloji (ENG)"
+              }
+            },
+            {
+              "Id": 320,
+              "Name": {
+                "Secondary": "ENGINEERING",
+                "Current": "Mühendislik",
+                "Primary": "Mühendislik"
+              }
+            },
+            {
+              "Id": 3203,
+              "Name": {
+                "Secondary": "TRANSPORTATION",
+                "Current": "ULAŞIM",
+                "Primary": "ULAŞIM"
+              }
+            },
+            {
+              "Id": 3215,
+              "Name": {
+                "Secondary": "ENGINEERING, MANUFACTURING",
+                "Current": "MÜHENDİSLİK, ÜRETİM",
+                "Primary": "MÜHENDİSLİK, ÜRETİM"
+              }
+            }
+          ],
+          "networkuserid": 12001425,
+          "corporatename_secondary": "Erzincan Binali Yildirim University",
+          "subtype_secondary": "Assistant Professor",
+          "enddate": null,
+          "birthplace": null,
+          "corporatename_primary": "Erzincan Binali Yıldırım Üniversitesi",
+          "educationcountryname_primary": [
+            "Almanya",
+            "Türkiye"
+          ],
+          "name": "MEHMET KÜRŞAT",
+          "title_secondary": "Assistant Professor",
+          "fullnamewithtitle_secondary": "Asst. Prof. MEHMET KÜRŞAT ÖKSÜZ",
+          "begindate_month": null,
+          "programname_primary": "Bilgisayar Bilimleri Anabilim Dalı",
+          "begindate_year": null,
+          "title_primary": "Dr.Öğr.Üyesi",
+          "begindate": null,
+          "countryname_primary": [
+            "Türkiye"
+          ],
+          "educationcountryname_secondary": [
+            "Germany",
+            "Turkey"
+          ],
+          "surname": "ÖKSÜZ",
+          "@version": "1",
+          "fullnamewithtitle_primary": "Dr.Öğr.Üyesi MEHMET KÜRŞAT ÖKSÜZ",
+          "enddate_month": null,
+          "departmentname_primary": "Bilgisayar Mühendisliği Bölümü",
+          "departmentname_secondary": "Bilgisayar Mühendisliği Bölümü",
+          "@timestamp": "2022-04-28T16:59:00.262Z",
+          "programname_secondary": "Bilgisayar Bilimleri Anabilim Dalı"
+        }
+      },
+      {
+        "_index": "search",
+        "_type": "Araştırmacılar",
+        "_id": "USR_100156",
+        "_score": 0.0348104,
+        "_source": {
+          "languagename_primary": [
+            "Almanca (A2 Temel)",
+            "İngilizce (C1 İleri)"
+          ],
+          "facultyname_secondary": "Hukuk Fakültesi",
+          "enddate_year": null,
+          "office": "Hukuk Fakültesi",
+          "reference_primary": {
+            "FacultyName": "Hukuk Fakültesi",
+            "FullName": "BÜŞRA YAŞAR",
+            "Title": "Arş.Gör.",
+            "DepartmentName": "Özel Hukuk Bölümü",
+            "FormatedFullNameForSearch": "büşra yaşar",
+            "ProgramName": "İş ve Sosyal Güvenlik Hukuku Anabilim Dalı",
+            "DefaultReference": "Arş.Gör. BÜŞRA YAŞAR, Hukuk Fakültesi, Özel Hukuk Bölümü"
+          },
+          "type": "User",
+          "isdeleted": false,
+          "countryname_secondary": [
+            "Turkey"
+          ],
+          "languagename_secondary": [
+            "English (C1 Advanced)",
+            "German (A2 Elementary)"
+          ],
+          "typeid": 21,
+          "id": "100156",
+          "reference_secondary": {
+            "FacultyName": "Hukuk Fakültesi",
+            "FullName": "BÜŞRA YAŞAR",
+            "Title": "Res. Asst.",
+            "DepartmentName": "Özel Hukuk Bölümü",
+            "FormatedFullNameForSearch": "büşra yaşar",
+            "ProgramName": "İş ve Sosyal Güvenlik Hukuku Anabilim Dalı",
+            "DefaultReference": "Res. Asst. BÜŞRA YAŞAR, Hukuk Fakültesi, Özel Hukuk Bölümü"
+          },
+          "fullnamewithtitleforsearch": "Arş.Gör. Büşra Yaşar",
+          "title_order": 11,
+          "facultyname_primary": "Hukuk Fakültesi",
+          "subtype_primary": "Araştırma Görevlisi",
+          "wostopic": [
+            {
+              "Id": 70,
+              "Name": {
+                "Secondary": "Social Sciences (SOC)",
+                "Current": "Sosyal Bilimler (SOC)",
+                "Primary": "Sosyal Bilimler (SOC)"
+              }
+            }
+          ],
+          "networkuserid": 12100156,
+          "corporatename_secondary": "Erzincan Binali Yildirim University",
+          "subtype_secondary": "Research Assistant",
+          "enddate": null,
+          "birthplace": "Şişli",
+          "corporatename_primary": "Erzincan Binali Yıldırım Üniversitesi",
+          "educationcountryname_primary": [
+            "Polonya",
+            "Türkiye"
+          ],
+          "name": "BÜŞRA",
+          "title_secondary": "Research Assistant",
+          "fullnamewithtitle_secondary": "Res. Asst. BÜŞRA YAŞAR",
+          "begindate_month": null,
+          "programname_primary": "İş ve Sosyal Güvenlik Hukuku Anabilim Dalı",
+          "begindate_year": null,
+          "title_primary": "Araştırma Görevlisi",
+          "begindate": null,
+          "countryname_primary": [
+            "Türkiye"
+          ],
+          "educationcountryname_secondary": [
+            "Poland",
+            "Turkey"
+          ],
+          "surname": "YAŞAR",
+          "@version": "1",
+          "fullnamewithtitle_primary": "Arş.Gör. BÜŞRA YAŞAR",
+          "enddate_month": null,
+          "departmentname_primary": "Özel Hukuk Bölümü",
+          "departmentname_secondary": "Özel Hukuk Bölümü",
+          "@timestamp": "2022-03-31T20:59:00.217Z",
+          "programname_secondary": "İş ve Sosyal Güvenlik Hukuku Anabilim Dalı"
+        }
+      },
+      {
+        "_index": "search",
+        "_type": "Araştırmacılar",
+        "_id": "USR_1096",
+        "_score": 0.0348104,
+        "_source": {
+          "languagename_primary": [
+            "İngilizce (B1 Orta)"
+          ],
+          "facultyname_secondary": null,
+          "enddate_year": null,
+          "office": null,
+          "reference_primary": {
+            "FacultyName": null,
+            "FullName": "BETÜL ŞENBAK TERZİ",
+            "Title": "Öğr.Gör.",
+            "DepartmentName": "Ulaştırma Hizmetleri Bölümü",
+            "FormatedFullNameForSearch": "betül şenbak terzi",
+            "ProgramName": "Sivil Havacılık Kabin Hizmetleri Pr.",
+            "DefaultReference": "Öğr.Gör. BETÜL ŞENBAK TERZİ, Ulaştırma Hizmetleri Bölümü"
+          },
+          "type": "User",
+          "isdeleted": false,
+          "countryname_secondary": [
+            "Turkey"
+          ],
+          "languagename_secondary": [
+            "English (B1 Intermediate)"
+          ],
+          "typeid": 21,
+          "id": "1096",
+          "reference_secondary": {
+            "FacultyName": null,
+            "FullName": "BETÜL ŞENBAK TERZİ",
+            "Title": "Lect.",
+            "DepartmentName": "Ulaştırma Hizmetleri Bölümü",
+            "FormatedFullNameForSearch": "betül şenbak terzi",
+            "ProgramName": "Sivil Havacılık Kabin Hizmetleri Pr.",
+            "DefaultReference": "Lect. BETÜL ŞENBAK TERZİ, Ulaştırma Hizmetleri Bölümü"
+          },
+          "fullnamewithtitleforsearch": "Öğr.Gör. Betül Şenbak Terzİ",
+          "title_order": 6,
+          "facultyname_primary": null,
+          "subtype_primary": "Öğretim Görevlisi",
+          "wostopic": [
+            {
+              "Id": 70,
+              "Name": {
+                "Secondary": "Social Sciences (SOC)",
+                "Current": "Sosyal Bilimler (SOC)",
+                "Primary": "Sosyal Bilimler (SOC)"
+              }
+            },
+            {
+              "Id": 720,
+              "Name": {
+                "Secondary": "SOCIAL SCIENCES, GENERAL",
+                "Current": "Sosyal Bilimler Genel",
+                "Primary": "Sosyal Bilimler Genel"
+              }
+            }
+          ],
+          "networkuserid": 12001096,
+          "corporatename_secondary": "Erzincan Binali Yildirim University",
+          "subtype_secondary": "Lecturer",
+          "enddate": null,
+          "birthplace": null,
+          "corporatename_primary": "Erzincan Binali Yıldırım Üniversitesi",
+          "educationcountryname_primary": [
+            "Türkiye"
+          ],
+          "name": "BETÜL",
+          "title_secondary": "Lecturer",
+          "fullnamewithtitle_secondary": "Lect. BETÜL ŞENBAK TERZİ",
+          "begindate_month": null,
+          "programname_primary": "Sivil Havacılık Kabin Hizmetleri Pr.",
+          "begindate_year": null,
+          "title_primary": "Öğretim Görevlisi",
+          "begindate": null,
+          "countryname_primary": [
+            "Türkiye"
+          ],
+          "educationcountryname_secondary": [
+            "Turkey"
+          ],
+          "surname": "ŞENBAK TERZİ",
+          "@version": "1",
+          "fullnamewithtitle_primary": "Öğr.Gör. BETÜL ŞENBAK TERZİ",
+          "enddate_month": null,
+          "departmentname_primary": "Ulaştırma Hizmetleri Bölümü",
+          "departmentname_secondary": "Ulaştırma Hizmetleri Bölümü",
+          "@timestamp": "2022-04-01T00:59:00.357Z",
+          "programname_secondary": "Sivil Havacılık Kabin Hizmetleri Pr."
+        }
+      },
+      {
+        "_index": "search",
+        "_type": "Araştırmacılar",
+        "_id": "USR_1137",
+        "_score": 0.0348104,
+        "_source": {
+          "languagename_primary": [
+            "İngilizce (B1 Orta)",
+            "İngilizce (B2 Orta Üstü)"
+          ],
+          "facultyname_secondary": "Hukuk Fakültesi",
+          "enddate_year": null,
+          "office": "Hukuk Fakültesi/ No:58",
+          "reference_primary": {
+            "FacultyName": "Hukuk Fakültesi",
+            "FullName": "AHMET NAR",
+            "Title": "Dr.Öğr.Üyesi",
+            "DepartmentName": "Özel Hukuk Bölümü",
+            "FormatedFullNameForSearch": "ahmet nar",
+            "ProgramName": "Medeni Hukuk Anabilim Dalı",
+            "DefaultReference": "Dr.Öğr.Üyesi AHMET NAR, Hukuk Fakültesi, Özel Hukuk Bölümü"
+          },
+          "type": "User",
+          "isdeleted": false,
+          "countryname_secondary": [
+            "Turkey"
+          ],
+          "languagename_secondary": [
+            "English (B1 Intermediate)",
+            "English (B2 Upper Intermediate)"
+          ],
+          "typeid": 21,
+          "id": "1137",
+          "reference_secondary": {
+            "FacultyName": "Hukuk Fakültesi",
+            "FullName": "AHMET NAR",
+            "Title": "Asst. Prof.",
+            "DepartmentName": "Özel Hukuk Bölümü",
+            "FormatedFullNameForSearch": "ahmet nar",
+            "ProgramName": "Medeni Hukuk Anabilim Dalı",
+            "DefaultReference": "Asst. Prof. AHMET NAR, Hukuk Fakültesi, Özel Hukuk Bölümü"
+          },
+          "fullnamewithtitleforsearch": "Dr.Öğr.Üyesi Ahmet Nar",
+          "title_order": 3,
+          "facultyname_primary": "Hukuk Fakültesi",
+          "subtype_primary": "Dr.Öğr.Üyesi",
+          "wostopic": [
+            {
+              "Id": 70,
+              "Name": {
+                "Secondary": "Social Sciences (SOC)",
+                "Current": "Social Sciences (SOC)",
+                "Primary": "Sosyal Bilimler (SOC)"
+              }
+            },
+            {
+              "Id": 720,
+              "Name": {
+                "Secondary": "SOCIAL SCIENCES, GENERAL",
+                "Current": "SOCIAL SCIENCES, GENERAL",
+                "Primary": "Sosyal Bilimler Genel"
+              }
+            },
+            {
+              "Id": 7225,
+              "Name": {
+                "Secondary": "LAW",
+                "Current": "LAW",
+                "Primary": "KANUN"
+              }
+            }
+          ],
+          "networkuserid": 12001137,
+          "corporatename_secondary": "Erzincan Binali Yildirim University",
+          "subtype_secondary": "Assistant Professor",
+          "enddate": null,
+          "birthplace": "Diğer",
+          "corporatename_primary": "Erzincan Binali Yıldırım Üniversitesi",
+          "educationcountryname_primary": [
+            "Türkiye"
+          ],
+          "name": "AHMET",
+          "title_secondary": "Assistant Professor",
+          "fullnamewithtitle_secondary": "Asst. Prof. AHMET NAR",
+          "begindate_month": null,
+          "programname_primary": "Medeni Hukuk Anabilim Dalı",
+          "begindate_year": null,
+          "title_primary": "Dr.Öğr.Üyesi",
+          "begindate": null,
+          "countryname_primary": [
+            "Türkiye"
+          ],
+          "educationcountryname_secondary": [
+            "Turkey"
+          ],
+          "surname": "NAR",
+          "@version": "1",
+          "fullnamewithtitle_primary": "Dr.Öğr.Üyesi AHMET NAR",
+          "enddate_month": null,
+          "departmentname_primary": "Özel Hukuk Bölümü",
+          "departmentname_secondary": "Özel Hukuk Bölümü",
+          "@timestamp": "2022-04-05T14:29:00.274Z",
+          "programname_secondary": "Medeni Hukuk Anabilim Dalı"
+        }
+      },
+      {
+        "_index": "search",
+        "_type": "Araştırmacılar",
+        "_id": "USR_1398",
+        "_score": 0.0348104,
+        "_source": {
+          "languagename_primary": [],
+          "facultyname_secondary": "Fen-Edebiyat Fakültesi",
+          "enddate_year": null,
+          "office": null,
+          "reference_primary": {
+            "FacultyName": "Fen-Edebiyat Fakültesi",
+            "FullName": "HASAN ALİ DİKEN",
+            "Title": "Arş.Gör.Dr.",
+            "DepartmentName": "Türk Dili ve Edebiyatı Bölümü",
+            "FormatedFullNameForSearch": "hasan ali diken",
+            "ProgramName": "Eski Türk Dili Anabilim Dalı",
+            "DefaultReference": "Arş.Gör.Dr. HASAN ALİ DİKEN, Fen-Edebiyat Fakültesi, Türk Dili ve Edebiyatı Bölümü"
+          },
+          "type": "User",
+          "isdeleted": false,
+          "countryname_secondary": [
+            "Turkey"
+          ],
+          "languagename_secondary": [],
+          "typeid": 21,
+          "id": "1398",
+          "reference_secondary": {
+            "FacultyName": "Fen-Edebiyat Fakültesi",
+            "FullName": "HASAN ALİ DİKEN",
+            "Title": "Res. Asst. PhD",
+            "DepartmentName": "Türk Dili ve Edebiyatı Bölümü",
+            "FormatedFullNameForSearch": "hasan ali diken",
+            "ProgramName": "Eski Türk Dili Anabilim Dalı",
+            "DefaultReference": "Res. Asst. PhD HASAN ALİ DİKEN, Fen-Edebiyat Fakültesi, Türk Dili ve Edebiyatı Bölümü"
+          },
+          "fullnamewithtitleforsearch": "Arş.Gör. Hasan Alİ Dİken",
+          "title_order": 11,
+          "facultyname_primary": "Fen-Edebiyat Fakültesi",
+          "subtype_primary": "Araştırma Görevlisi",
+          "wostopic": [
+            {
+              "Id": 7219,
+              "Name": {
+                "Secondary": "FOLKLORE",
+                "Current": "FOLKLOR",
+                "Primary": "FOLKLOR"
+              }
+            }
+          ],
+          "networkuserid": 12001398,
+          "corporatename_secondary": "Erzincan Binali Yildirim University",
+          "subtype_secondary": "Research Assistant",
+          "enddate": null,
+          "birthplace": "Kars",
+          "corporatename_primary": "Erzincan Binali Yıldırım Üniversitesi",
+          "educationcountryname_primary": [
+            "Türkiye"
+          ],
+          "name": "HASAN ALİ",
+          "title_secondary": "Research Assistant",
+          "fullnamewithtitle_secondary": "Res. Asst. HASAN ALİ DİKEN",
+          "begindate_month": null,
+          "programname_primary": "Eski Türk Dili Anabilim Dalı",
+          "begindate_year": null,
+          "title_primary": "Araştırma Görevlisi",
+          "begindate": null,
+          "countryname_primary": [
+            "Türkiye"
+          ],
+          "educationcountryname_secondary": [
+            "Turkey"
+          ],
+          "surname": "DİKEN",
+          "@version": "1",
+          "fullnamewithtitle_primary": "Arş.Gör. HASAN ALİ DİKEN",
+          "enddate_month": null,
+          "departmentname_primary": "Türk Dili ve Edebiyatı Bölümü",
+          "departmentname_secondary": "Türk Dili ve Edebiyatı Bölümü",
+          "@timestamp": "2022-04-05T23:59:00.352Z",
+          "programname_secondary": "Eski Türk Dili Anabilim Dalı"
+        }
+      },
+      {
+        "_index": "search",
+        "_type": "Araştırmacılar",
+        "_id": "USR_1365",
+        "_score": 0.0348104,
+        "_source": {
+          "languagename_primary": [
+            "İngilizce (B1 Orta)"
+          ],
+          "facultyname_secondary": "Hukuk Fakültesi",
+          "enddate_year": null,
+          "office": null,
+          "reference_primary": {
+            "FacultyName": "Hukuk Fakültesi",
+            "FullName": "VİLDAN SEZİŞLİ",
+            "Title": "Dr.Öğr.Üyesi",
+            "DepartmentName": "Özel Hukuk Bölümü",
+            "FormatedFullNameForSearch": "vildan sezişli",
+            "ProgramName": "Milletlerarası Özel Hukuk Anabilim Dalı",
+            "DefaultReference": "Dr.Öğr.Üyesi VİLDAN SEZİŞLİ, Hukuk Fakültesi, Özel Hukuk Bölümü"
+          },
+          "type": "User",
+          "isdeleted": false,
+          "countryname_secondary": [
+            "Turkey"
+          ],
+          "languagename_secondary": [
+            "English (B1 Intermediate)"
+          ],
+          "typeid": 21,
+          "id": "1365",
+          "reference_secondary": {
+            "FacultyName": "Hukuk Fakültesi",
+            "FullName": "VİLDAN SEZİŞLİ",
+            "Title": "Asst. Prof.",
+            "DepartmentName": "Özel Hukuk Bölümü",
+            "FormatedFullNameForSearch": "vildan sezişli",
+            "ProgramName": "Milletlerarası Özel Hukuk Anabilim Dalı",
+            "DefaultReference": "Asst. Prof. VİLDAN SEZİŞLİ, Hukuk Fakültesi, Özel Hukuk Bölümü"
+          },
+          "fullnamewithtitleforsearch": "Dr.Öğr.Üyesi Vİldan Sezİşlİ",
+          "title_order": 3,
+          "facultyname_primary": "Hukuk Fakültesi",
+          "subtype_primary": "Dr.Öğr.Üyesi",
+          "wostopic": [
+            {
+              "Id": 70,
+              "Name": {
+                "Secondary": "Social Sciences (SOC)",
+                "Current": "Sosyal Bilimler (SOC)",
+                "Primary": "Sosyal Bilimler (SOC)"
+              }
+            }
+          ],
+          "networkuserid": 12001365,
+          "corporatename_secondary": "Erzincan Binali Yildirim University",
+          "subtype_secondary": "Assistant Professor",
+          "enddate": null,
+          "birthplace": null,
+          "corporatename_primary": "Erzincan Binali Yıldırım Üniversitesi",
+          "educationcountryname_primary": [
+            "Türkiye"
+          ],
+          "name": "VİLDAN",
+          "title_secondary": "Assistant Professor",
+          "fullnamewithtitle_secondary": "Asst. Prof. VİLDAN SEZİŞLİ",
+          "begindate_month": null,
+          "programname_primary": "Milletlerarası Özel Hukuk Anabilim Dalı",
+          "begindate_year": null,
+          "title_primary": "Dr.Öğr.Üyesi",
+          "begindate": null,
+          "countryname_primary": [
+            "Türkiye"
+          ],
+          "educationcountryname_secondary": [
+            "Turkey"
+          ],
+          "surname": "SEZİŞLİ",
+          "@version": "1",
+          "fullnamewithtitle_primary": "Dr.Öğr.Üyesi VİLDAN SEZİŞLİ",
+          "enddate_month": null,
+          "departmentname_primary": "Özel Hukuk Bölümü",
+          "departmentname_secondary": "Özel Hukuk Bölümü",
+          "@timestamp": "2022-04-06T18:29:00.317Z",
+          "programname_secondary": "Milletlerarası Özel Hukuk Anabilim Dalı"
+        }
+      },
+      {
+        "_index": "search",
+        "_type": "Araştırmacılar",
+        "_id": "USR_1662",
+        "_score": 0.0348104,
+        "_source": {
+          "languagename_primary": [
+            "İngilizce (B1 Orta)"
+          ],
+          "facultyname_secondary": "Sağlık Bilimleri Fakültesi",
+          "enddate_year": null,
+          "office": null,
+          "reference_primary": {
+            "FacultyName": "Sağlık Bilimleri Fakültesi",
+            "FullName": "MERYEM FIRAT",
+            "Title": "Doç.Dr.",
+            "DepartmentName": "Hemşirelik Bölümü",
+            "FormatedFullNameForSearch": "meryem fırat",
+            "ProgramName": "Ruh Sağlığı ve Psikiyatri Hemşireliği Anabilim Dalı",
+            "DefaultReference": "Doç.Dr. MERYEM FIRAT, Sağlık Bilimleri Fakültesi, Hemşirelik Bölümü"
+          },
+          "type": "User",
+          "isdeleted": false,
+          "countryname_secondary": [
+            "Turkey"
+          ],
+          "languagename_secondary": [
+            "English (B1 Intermediate)"
+          ],
+          "typeid": 21,
+          "id": "1662",
+          "reference_secondary": {
+            "FacultyName": "Sağlık Bilimleri Fakültesi",
+            "FullName": "MERYEM FIRAT",
+            "Title": "Assoc. Prof.",
+            "DepartmentName": "Hemşirelik Bölümü",
+            "FormatedFullNameForSearch": "meryem firat",
+            "ProgramName": "Ruh Sağlığı ve Psikiyatri Hemşireliği Anabilim Dalı",
+            "DefaultReference": "Assoc. Prof. MERYEM FIRAT, Sağlık Bilimleri Fakültesi, Hemşirelik Bölümü"
+          },
+          "fullnamewithtitleforsearch": "Dr.Öğr.Üyesi Meryem Firat",
+          "title_order": 3,
+          "facultyname_primary": "Sağlık Bilimleri Fakültesi",
+          "subtype_primary": "Dr.Öğr.Üyesi",
+          "wostopic": [
+            {
+              "Id": 20,
+              "Name": {
+                "Secondary": "Clinical Medicine (MED)",
+                "Current": "Klinik Tıp (MED)",
+                "Primary": "Klinik Tıp (MED)"
+              }
+            },
+            {
+              "Id": 210,
+              "Name": {
+                "Secondary": "CLINICAL MEDICINE",
+                "Current": "Klinik Tıp",
+                "Primary": "Klinik Tıp"
+              }
+            },
+            {
+              "Id": 2133,
+              "Name": {
+                "Secondary": "NURSING",
+                "Current": "HEMŞİRELİK",
+                "Primary": "HEMŞİRELİK"
+              }
+            }
+          ],
+          "networkuserid": 12001662,
+          "corporatename_secondary": "Erzincan Binali Yildirim University",
+          "subtype_secondary": "Assistant Professor",
+          "enddate": null,
+          "birthplace": "Erzincan",
+          "corporatename_primary": "Erzincan Binali Yıldırım Üniversitesi",
+          "educationcountryname_primary": [
+            "Türkiye"
+          ],
+          "name": "MERYEM",
+          "title_secondary": "Assistant Professor",
+          "fullnamewithtitle_secondary": "Asst. Prof. MERYEM FIRAT",
+          "begindate_month": null,
+          "programname_primary": "Ruh Sağlığı ve Psikiyatri Hemşireliği Anabilim Dalı",
+          "begindate_year": null,
+          "title_primary": "Dr.Öğr.Üyesi",
+          "begindate": null,
+          "countryname_primary": [
+            "Türkiye"
+          ],
+          "educationcountryname_secondary": [
+            "Turkey"
+          ],
+          "surname": "FIRAT",
+          "@version": "1",
+          "fullnamewithtitle_primary": "Dr.Öğr.Üyesi MERYEM FIRAT",
+          "enddate_month": null,
+          "departmentname_primary": "Hemşirelik Bölümü",
+          "departmentname_secondary": "Hemşirelik Bölümü",
+          "@timestamp": "2022-04-13T02:29:00.151Z",
+          "programname_secondary": "Ruh Sağlığı ve Psikiyatri Hemşireliği Anabilim Dalı"
+        }
+      },
+      {
+        "_index": "search",
+        "_type": "Araştırmacılar",
+        "_id": "USR_1135",
+        "_score": 0.0348104,
+        "_source": {
+          "languagename_primary": [
+            "İngilizce (B2 Orta Üstü)"
+          ],
+          "facultyname_secondary": "Eğitim Fakültesi",
+          "enddate_year": null,
+          "office": "A1.119",
+          "reference_primary": {
+            "FacultyName": "Eğitim Fakültesi",
+            "FullName": "ZEKERİYA FATİH İNEÇ",
+            "Title": "Doç.Dr.",
+            "DepartmentName": "Temel Eğitim Bölümü",
+            "FormatedFullNameForSearch": "zekeriya fatih ineç",
+            "ProgramName": "Okul Öncesi Eğitimi Anabilim Dalı",
+            "DefaultReference": "Doç.Dr. ZEKERİYA FATİH İNEÇ, Eğitim Fakültesi, Temel Eğitim Bölümü"
+          },
+          "type": "User",
+          "isdeleted": false,
+          "countryname_secondary": [
+            "Turkey"
+          ],
+          "languagename_secondary": [
+            "English (B2 Upper Intermediate)"
+          ],
+          "typeid": 21,
+          "id": "1135",
+          "reference_secondary": {
+            "FacultyName": "Eğitim Fakültesi",
+            "FullName": "ZEKERİYA FATİH İNEÇ",
+            "Title": "Assoc. Prof.",
+            "DepartmentName": "Temel Eğitim Bölümü",
+            "FormatedFullNameForSearch": "zekeriya fatih ineç",
+            "ProgramName": "Okul Öncesi Eğitimi Anabilim Dalı",
+            "DefaultReference": "Assoc. Prof. ZEKERİYA FATİH İNEÇ, Eğitim Fakültesi, Temel Eğitim Bölümü"
+          },
+          "fullnamewithtitleforsearch": "Dr.Öğr.Üyesi Zekerİya Fatİh İneç",
+          "title_order": 3,
+          "facultyname_primary": "Eğitim Fakültesi",
+          "subtype_primary": "Dr.Öğr.Üyesi",
+          "wostopic": [
+            {
+              "Id": 70,
+              "Name": {
+                "Secondary": "Social Sciences (SOC)",
+                "Current": "Sosyal Bilimler (SOC)",
+                "Primary": "Sosyal Bilimler (SOC)"
+              }
+            },
+            {
+              "Id": 720,
+              "Name": {
+                "Secondary": "SOCIAL SCIENCES, GENERAL",
+                "Current": "Sosyal Bilimler Genel",
+                "Primary": "Sosyal Bilimler Genel"
+              }
+            },
+            {
+              "Id": 7210,
+              "Name": {
+                "Secondary": "EDUCATION & EDUCATIONAL RESEARCH",
+                "Current": "EĞİTİM VE EĞİTİM ARAŞTIRMASI",
+                "Primary": "EĞİTİM VE EĞİTİM ARAŞTIRMASI"
+              }
+            }
+          ],
+          "networkuserid": 12001135,
+          "corporatename_secondary": "Erzincan Binali Yildirim University",
+          "subtype_secondary": "Assistant Professor",
+          "enddate": null,
+          "birthplace": "Diğer",
+          "corporatename_primary": "Erzincan Binali Yıldırım Üniversitesi",
+          "educationcountryname_primary": [
+            "Türkiye"
+          ],
+          "name": "ZEKERİYA FATİH",
+          "title_secondary": "Assistant Professor",
+          "fullnamewithtitle_secondary": "Asst. Prof. ZEKERİYA FATİH İNEÇ",
+          "begindate_month": null,
+          "programname_primary": "Okul Öncesi Eğitimi Anabilim Dalı",
+          "begindate_year": null,
+          "title_primary": "Dr.Öğr.Üyesi",
+          "begindate": null,
+          "countryname_primary": [
+            "Türkiye"
+          ],
+          "educationcountryname_secondary": [
+            "Turkey"
+          ],
+          "surname": "İNEÇ",
+          "@version": "1",
+          "fullnamewithtitle_primary": "Dr.Öğr.Üyesi ZEKERİYA FATİH İNEÇ",
+          "enddate_month": null,
+          "departmentname_primary": "Temel Eğitim Bölümü",
+          "departmentname_secondary": "Temel Eğitim Bölümü",
+          "@timestamp": "2022-04-11T05:29:00.305Z",
+          "programname_secondary": "Okul Öncesi Eğitimi Anabilim Dalı"
+        }
+      },
+      {
+        "_index": "search",
+        "_type": "Araştırmacılar",
+        "_id": "USR_100276",
+        "_score": 0.0348104,
+        "_source": {
+          "languagename_primary": [],
+          "facultyname_secondary": "Sağlık Bilimleri Fakültesi",
+          "enddate_year": null,
+          "office": null,
+          "reference_primary": {
+            "FacultyName": "Sağlık Bilimleri Fakültesi",
+            "FullName": "İLTİFAT HÜMEYRA  DİNÇ",
+            "Title": "Arş.Gör.",
+            "DepartmentName": "Ebelik Bölümü",
+            "FormatedFullNameForSearch": "iltifat hümeyra  dinç",
+            "ProgramName": "Ebelik Anabilim Dalı",
+            "DefaultReference": "Arş.Gör. İLTİFAT HÜMEYRA  DİNÇ, Sağlık Bilimleri Fakültesi, Ebelik Bölümü"
+          },
+          "type": "User",
+          "isdeleted": false,
+          "countryname_secondary": [
+            "Turkey"
+          ],
+          "languagename_secondary": [],
+          "typeid": 21,
+          "id": "100276",
+          "reference_secondary": {
+            "FacultyName": "Sağlık Bilimleri Fakültesi",
+            "FullName": "İLTİFAT HÜMEYRA  DİNÇ",
+            "Title": "Res. Asst.",
+            "DepartmentName": "Ebelik Bölümü",
+            "FormatedFullNameForSearch": "iltifat hümeyra  dinç",
+            "ProgramName": "Ebelik Anabilim Dalı",
+            "DefaultReference": "Res. Asst. İLTİFAT HÜMEYRA  DİNÇ, Sağlık Bilimleri Fakültesi, Ebelik Bölümü"
+          },
+          "fullnamewithtitleforsearch": "Arş.Gör. İltİfat Hümeyra  Dİnç",
+          "title_order": 11,
+          "facultyname_primary": "Sağlık Bilimleri Fakültesi",
+          "subtype_primary": "Araştırma Görevlisi",
+          "networkuserid": 12100276,
+          "corporatename_secondary": "Erzincan Binali Yildirim University",
+          "subtype_secondary": "Research Assistant",
+          "enddate": null,
+          "birthplace": null,
+          "corporatename_primary": "Erzincan Binali Yıldırım Üniversitesi",
+          "educationcountryname_primary": [],
+          "name": "İLTİFAT HÜMEYRA ",
+          "title_secondary": "Research Assistant",
+          "fullnamewithtitle_secondary": "Res. Asst. İLTİFAT HÜMEYRA  DİNÇ",
+          "begindate_month": null,
+          "programname_primary": "Ebelik Anabilim Dalı",
+          "begindate_year": null,
+          "title_primary": "Araştırma Görevlisi",
+          "begindate": null,
+          "countryname_primary": [
+            "Türkiye"
+          ],
+          "educationcountryname_secondary": [],
+          "surname": "DİNÇ",
+          "@version": "1",
+          "fullnamewithtitle_primary": "Arş.Gör. İLTİFAT HÜMEYRA  DİNÇ",
+          "enddate_month": null,
+          "departmentname_primary": "Ebelik Bölümü",
+          "departmentname_secondary": "Ebelik Bölümü",
+          "@timestamp": "2022-04-11T18:59:00.260Z",
+          "programname_secondary": "Ebelik Anabilim Dalı"
+        }
+      },
+      {
+        "_index": "search",
+        "_type": "Araştırmacılar",
+        "_id": "USR_1712",
+        "_score": 0.0348104,
+        "_source": {
+          "languagename_primary": [
+            "İngilizce (B2 Orta Üstü)"
+          ],
+          "facultyname_secondary": null,
+          "enddate_year": null,
+          "office": null,
+          "reference_primary": {
+            "FacultyName": null,
+            "FullName": "ERHAN HANCIĞAZ",
+            "Title": "Öğr.Gör.Dr.",
+            "DepartmentName": "Büro Hizmetleri ve Sekreterlik Bölümü",
+            "FormatedFullNameForSearch": "erhan hancığaz",
+            "ProgramName": "Büro Yönetimi ve Yönetici Asistanlığı Pr.",
+            "DefaultReference": "Öğr.Gör.Dr. ERHAN HANCIĞAZ, Büro Hizmetleri ve Sekreterlik Bölümü"
+          },
+          "type": "User",
+          "isdeleted": false,
+          "countryname_secondary": [
+            "Turkey"
+          ],
+          "languagename_secondary": [
+            "English (B2 Upper Intermediate)"
+          ],
+          "typeid": 21,
+          "id": "1712",
+          "reference_secondary": {
+            "FacultyName": null,
+            "FullName": "ERHAN HANCIĞAZ",
+            "Title": "Lect. PhD",
+            "DepartmentName": "Büro Hizmetleri ve Sekreterlik Bölümü",
+            "FormatedFullNameForSearch": "erhan hanciğaz",
+            "ProgramName": "Büro Yönetimi ve Yönetici Asistanlığı Pr.",
+            "DefaultReference": "Lect. PhD ERHAN HANCIĞAZ, Büro Hizmetleri ve Sekreterlik Bölümü"
+          },
+          "fullnamewithtitleforsearch": "Öğr.Gör. Erhan Hanciğaz",
+          "title_order": 6,
+          "facultyname_primary": null,
+          "subtype_primary": "Öğretim Görevlisi",
+          "wostopic": [
+            {
+              "Id": 50,
+              "Name": {
+                "Secondary": "Arts & Humanities (AHCI)",
+                "Current": "Arts & Humanities (AHCI)",
+                "Primary": "Sanat ve Beşeri Bilimler (AHCI)"
+              }
+            },
+            {
+              "Id": 70,
+              "Name": {
+                "Secondary": "Social Sciences (SOC)",
+                "Current": "Social Sciences (SOC)",
+                "Primary": "Sosyal Bilimler (SOC)"
+              }
+            },
+            {
+              "Id": 510,
+              "Name": {
+                "Secondary": "ARTS & HUMANITIES",
+                "Current": "ARTS & HUMANITIES",
+                "Primary": "Sanat ve Beşeri Bilimler"
+              }
+            },
+            {
+              "Id": 720,
+              "Name": {
+                "Secondary": "SOCIAL SCIENCES, GENERAL",
+                "Current": "SOCIAL SCIENCES, GENERAL",
+                "Primary": "Sosyal Bilimler Genel"
+              }
+            },
+            {
+              "Id": 5102,
+              "Name": {
+                "Secondary": "CULTURAL STUDIES",
+                "Current": "CULTURAL STUDIES",
+                "Primary": "KÜLTÜREL ÇALIŞMALAR"
+              }
+            },
+            {
+              "Id": 5125,
+              "Name": {
+                "Secondary": "ART",
+                "Current": "ART",
+                "Primary": "SANAT"
+              }
+            },
+            {
+              "Id": 7207,
+              "Name": {
+                "Secondary": "COMMUNICATION",
+                "Current": "COMMUNICATION",
+                "Primary": "İLETİŞİM"
+              }
+            },
+            {
+              "Id": 7218,
+              "Name": {
+                "Secondary": "FILM, RADIO, TELEVISION",
+                "Current": "FILM, RADIO, TELEVISION",
+                "Primary": "FİLM, RADYO, TELEVİZYON"
+              }
+            }
+          ],
+          "networkuserid": 12001712,
+          "corporatename_secondary": "Erzincan Binali Yildirim University",
+          "subtype_secondary": "Lecturer",
+          "enddate": null,
+          "birthplace": "Erzurum",
+          "corporatename_primary": "Erzincan Binali Yıldırım Üniversitesi",
+          "educationcountryname_primary": [
+            "Türkiye"
+          ],
+          "name": "ERHAN",
+          "title_secondary": "Lecturer",
+          "fullnamewithtitle_secondary": "Lect. ERHAN HANCIĞAZ",
+          "begindate_month": null,
+          "programname_primary": "Büro Yönetimi ve Yönetici Asistanlığı Pr.",
+          "begindate_year": null,
+          "title_primary": "Öğretim Görevlisi",
+          "begindate": null,
+          "countryname_primary": [
+            "Türkiye"
+          ],
+          "educationcountryname_secondary": [
+            "Turkey"
+          ],
+          "surname": "HANCIĞAZ",
+          "@version": "1",
+          "fullnamewithtitle_primary": "Öğr.Gör. ERHAN HANCIĞAZ",
+          "enddate_month": null,
+          "departmentname_primary": "Büro Hizmetleri ve Sekreterlik Bölümü",
+          "departmentname_secondary": "Büro Hizmetleri ve Sekreterlik Bölümü",
+          "@timestamp": "2022-04-14T14:59:00.215Z",
+          "programname_secondary": "Büro Yönetimi ve Yönetici Asistanlığı Pr."
+        }
+      },
+      {
+        "_index": "search",
+        "_type": "Araştırmacılar",
+        "_id": "USR_100283",
+        "_score": 0.0348104,
+        "_source": {
+          "languagename_primary": [],
+          "facultyname_secondary": "Tercan Meslek Yüksekokulu",
+          "enddate_year": null,
+          "office": null,
+          "reference_primary": {
+            "FacultyName": "Tercan Meslek Yüksekokulu",
+            "FullName": "NAZLICAN  ÇAVLİ",
+            "Title": "Öğr.Gör.",
+            "DepartmentName": "Elektrik ve Enerji Bölümü",
+            "FormatedFullNameForSearch": "nazlıcan  çavli",
+            "ProgramName": "Elektrik Pr.",
+            "DefaultReference": "Öğr.Gör. NAZLICAN  ÇAVLİ, Tercan Meslek Yüksekokulu, Elektrik ve Enerji Bölümü"
+          },
+          "type": "User",
+          "isdeleted": false,
+          "countryname_secondary": [
+            "Turkey"
+          ],
+          "languagename_secondary": [],
+          "typeid": 21,
+          "id": "100283",
+          "reference_secondary": {
+            "FacultyName": "Tercan Meslek Yüksekokulu",
+            "FullName": "NAZLICAN  ÇAVLİ",
+            "Title": "Lect.",
+            "DepartmentName": "Elektrik ve Enerji Bölümü",
+            "FormatedFullNameForSearch": "nazlican  çavli",
+            "ProgramName": "Elektrik Pr.",
+            "DefaultReference": "Lect. NAZLICAN  ÇAVLİ, Tercan Meslek Yüksekokulu, Elektrik ve Enerji Bölümü"
+          },
+          "fullnamewithtitleforsearch": "Öğr.Gör. Nazlican  Çavlİ",
+          "title_order": 6,
+          "facultyname_primary": "Tercan Meslek Yüksekokulu",
+          "subtype_primary": "Öğretim Görevlisi",
+          "networkuserid": 12100283,
+          "corporatename_secondary": "Erzincan Binali Yildirim University",
+          "subtype_secondary": "Lecturer",
+          "enddate": null,
+          "birthplace": null,
+          "corporatename_primary": "Erzincan Binali Yıldırım Üniversitesi",
+          "educationcountryname_primary": [],
+          "name": "NAZLICAN ",
+          "title_secondary": "Lecturer",
+          "fullnamewithtitle_secondary": "Lect. NAZLICAN  ÇAVLİ",
+          "begindate_month": null,
+          "programname_primary": "Elektrik Pr.",
+          "begindate_year": null,
+          "title_primary": "Öğretim Görevlisi",
+          "begindate": null,
+          "countryname_primary": [
+            "Türkiye"
+          ],
+          "educationcountryname_secondary": [],
+          "surname": "ÇAVLİ",
+          "@version": "1",
+          "fullnamewithtitle_primary": "Öğr.Gör. NAZLICAN  ÇAVLİ",
+          "enddate_month": null,
+          "departmentname_primary": "Elektrik ve Enerji Bölümü",
+          "departmentname_secondary": "Elektrik ve Enerji Bölümü",
+          "@timestamp": "2022-04-15T17:59:00.207Z",
+          "programname_secondary": "Elektrik Pr."
+        }
+      },
+      {
+        "_index": "search",
+        "_type": "Araştırmacılar",
+        "_id": "USR_1102",
+        "_score": 0.0348104,
+        "_source": {
+          "languagename_primary": [],
+          "facultyname_secondary": "Eğitim Fakültesi",
+          "enddate_year": null,
+          "office": null,
+          "reference_primary": {
+            "FacultyName": "Eğitim Fakültesi",
+            "FullName": "FERDİ BAHADIR",
+            "Title": "Doç.Dr.",
+            "DepartmentName": "Eğitim Bilimleri Bölümü",
+            "FormatedFullNameForSearch": "ferdi bahadır",
+            "ProgramName": "Eğitim Programları ve Öğretim Anabilim Dalı",
+            "DefaultReference": "Doç.Dr. FERDİ BAHADIR, Eğitim Fakültesi, Eğitim Bilimleri Bölümü"
+          },
+          "type": "User",
+          "isdeleted": false,
+          "countryname_secondary": [
+            "Turkey"
+          ],
+          "languagename_secondary": [],
+          "typeid": 21,
+          "id": "1102",
+          "reference_secondary": {
+            "FacultyName": "Eğitim Fakültesi",
+            "FullName": "FERDİ BAHADIR",
+            "Title": "Assoc. Prof.",
+            "DepartmentName": "Eğitim Bilimleri Bölümü",
+            "FormatedFullNameForSearch": "ferdi bahadir",
+            "ProgramName": "Eğitim Programları ve Öğretim Anabilim Dalı",
+            "DefaultReference": "Assoc. Prof. FERDİ BAHADIR, Eğitim Fakültesi, Eğitim Bilimleri Bölümü"
+          },
+          "fullnamewithtitleforsearch": "Dr.Öğr.Üyesi Ferdİ Bahadir",
+          "title_order": 3,
+          "facultyname_primary": "Eğitim Fakültesi",
+          "subtype_primary": "Dr.Öğr.Üyesi",
+          "wostopic": [
+            {
+              "Id": 70,
+              "Name": {
+                "Secondary": "Social Sciences (SOC)",
+                "Current": "Sosyal Bilimler (SOC)",
+                "Primary": "Sosyal Bilimler (SOC)"
+              }
+            },
+            {
+              "Id": 720,
+              "Name": {
+                "Secondary": "SOCIAL SCIENCES, GENERAL",
+                "Current": "Sosyal Bilimler Genel",
+                "Primary": "Sosyal Bilimler Genel"
+              }
+            },
+            {
+              "Id": 7210,
+              "Name": {
+                "Secondary": "EDUCATION & EDUCATIONAL RESEARCH",
+                "Current": "EĞİTİM VE EĞİTİM ARAŞTIRMASI",
+                "Primary": "EĞİTİM VE EĞİTİM ARAŞTIRMASI"
+              }
+            }
+          ],
+          "networkuserid": 12001102,
+          "corporatename_secondary": "Erzincan Binali Yildirim University",
+          "subtype_secondary": "Assistant Professor",
+          "enddate": null,
+          "birthplace": "Diğer",
+          "corporatename_primary": "Erzincan Binali Yıldırım Üniversitesi",
+          "educationcountryname_primary": [
+            "Türkiye"
+          ],
+          "name": "FERDİ",
+          "title_secondary": "Assistant Professor",
+          "fullnamewithtitle_secondary": "Asst. Prof. FERDİ BAHADIR",
+          "begindate_month": null,
+          "programname_primary": "Eğitim Programları ve Öğretim Anabilim Dalı",
+          "begindate_year": null,
+          "title_primary": "Dr.Öğr.Üyesi",
+          "begindate": null,
+          "countryname_primary": [
+            "Türkiye"
+          ],
+          "educationcountryname_secondary": [
+            "Turkey"
+          ],
+          "surname": "BAHADIR",
+          "@version": "1",
+          "fullnamewithtitle_primary": "Dr.Öğr.Üyesi FERDİ BAHADIR",
+          "enddate_month": null,
+          "departmentname_primary": "Eğitim Bilimleri Bölümü",
+          "departmentname_secondary": "Eğitim Bilimleri Bölümü",
+          "@timestamp": "2022-04-18T03:29:00.292Z",
+          "programname_secondary": "Eğitim Programları ve Öğretim Anabilim Dalı"
+        }
+      },
+      {
+        "_index": "search",
+        "_type": "Araştırmacılar",
+        "_id": "USR_1706",
+        "_score": 0.0348104,
+        "_source": {
+          "languagename_primary": [
+            "İngilizce (B1 Orta)",
+            "İngilizce (B2 Orta Üstü)"
+          ],
+          "facultyname_secondary": "Mühendislik-Mimarlık Fakültesi",
+          "enddate_year": null,
+          "office": "C1 Blok  No: 228",
+          "reference_primary": {
+            "FacultyName": "Mühendislik-Mimarlık Fakültesi",
+            "FullName": "FATİH YAVUZ ILGIN",
+            "Title": "Dr.Öğr.Üyesi",
+            "DepartmentName": "Elektrik-Elektronik Mühendisliği Bölümü",
+            "FormatedFullNameForSearch": "fatih yavuz ılgın",
+            "ProgramName": "Haberleşme Anabilim Dalı",
+            "DefaultReference": "Dr.Öğr.Üyesi FATİH YAVUZ ILGIN, Mühendislik-Mimarlık Fakültesi, Elektrik-Elektronik Mühendisliği Bölümü"
+          },
+          "type": "User",
+          "isdeleted": false,
+          "countryname_secondary": [
+            "Turkey"
+          ],
+          "languagename_secondary": [
+            "English (B1 Intermediate)",
+            "English (B2 Upper Intermediate)"
+          ],
+          "typeid": 21,
+          "id": "1706",
+          "reference_secondary": {
+            "FacultyName": "Mühendislik-Mimarlık Fakültesi",
+            "FullName": "FATİH YAVUZ ILGIN",
+            "Title": "Asst. Prof.",
+            "DepartmentName": "Elektrik-Elektronik Mühendisliği Bölümü",
+            "FormatedFullNameForSearch": "fatih yavuz ilgin",
+            "ProgramName": "Haberleşme Anabilim Dalı",
+            "DefaultReference": "Asst. Prof. FATİH YAVUZ ILGIN, Mühendislik-Mimarlık Fakültesi, Elektrik-Elektronik Mühendisliği Bölümü"
+          },
+          "fullnamewithtitleforsearch": "Dr.Öğr.Üyesi Fatİh Yavuz Ilgin",
+          "title_order": 3,
+          "facultyname_primary": "Mühendislik-Mimarlık Fakültesi",
+          "subtype_primary": "Dr.Öğr.Üyesi",
+          "wostopic": [
+            {
+              "Id": 30,
+              "Name": {
+                "Secondary": "Engineering, Computing & Technology (ENG)",
+                "Current": "Mühendislik, Bilişim ve Teknoloji (ENG)",
+                "Primary": "Mühendislik, Bilişim ve Teknoloji (ENG)"
+              }
+            },
+            {
+              "Id": 320,
+              "Name": {
+                "Secondary": "ENGINEERING",
+                "Current": "Mühendislik",
+                "Primary": "Mühendislik"
+              }
+            },
+            {
+              "Id": 3219,
+              "Name": {
+                "Secondary": "ENGINEERING, ELECTRICAL & ELECTRONIC",
+                "Current": "MÜHENDİSLİK, ELEKTRİK VE ELEKTRONİK",
+                "Primary": "MÜHENDİSLİK, ELEKTRİK VE ELEKTRONİK"
+              }
+            }
+          ],
+          "networkuserid": 12001706,
+          "corporatename_secondary": "Erzincan Binali Yildirim University",
+          "subtype_secondary": "Assistant Professor",
+          "enddate": null,
+          "birthplace": "Erzincan",
+          "corporatename_primary": "Erzincan Binali Yıldırım Üniversitesi",
+          "educationcountryname_primary": [
+            "Türkiye"
+          ],
+          "name": "FATİH YAVUZ",
+          "title_secondary": "Assistant Professor",
+          "fullnamewithtitle_secondary": "Asst. Prof. FATİH YAVUZ ILGIN",
+          "begindate_month": null,
+          "programname_primary": "Haberleşme Anabilim Dalı",
+          "begindate_year": null,
+          "title_primary": "Dr.Öğr.Üyesi",
+          "begindate": null,
+          "countryname_primary": [
+            "Türkiye"
+          ],
+          "educationcountryname_secondary": [
+            "Turkey"
+          ],
+          "surname": "ILGIN",
+          "@version": "1",
+          "fullnamewithtitle_primary": "Dr.Öğr.Üyesi FATİH YAVUZ ILGIN",
+          "enddate_month": null,
+          "departmentname_primary": "Elektrik-Elektronik Mühendisliği Bölümü",
+          "departmentname_secondary": "Elektrik-Elektronik Mühendisliği Bölümü",
+          "@timestamp": "2022-04-18T15:59:00.110Z",
+          "programname_secondary": "Haberleşme Anabilim Dalı"
+        }
+      },
+      {
+        "_index": "search",
+        "_type": "Araştırmacılar",
+        "_id": "USR_100290",
+        "_score": 0.0348104,
+        "_source": {
+          "languagename_primary": [],
+          "facultyname_secondary": "Rektörlük",
+          "enddate_year": null,
+          "office": null,
+          "reference_primary": {
+            "FacultyName": "Rektörlük",
+            "FullName": "NECİP GÖKHAN  TAŞ",
+            "Title": "Öğr.Gör.",
+            "DepartmentName": "Merkez Laboratuvarları",
+            "FormatedFullNameForSearch": "necip gökhan  taş",
+            "ProgramName": null,
+            "DefaultReference": "Öğr.Gör. NECİP GÖKHAN  TAŞ, Rektörlük, Merkez Laboratuvarları"
+          },
+          "type": "User",
+          "isdeleted": false,
+          "countryname_secondary": [
+            "Turkey"
+          ],
+          "languagename_secondary": [],
+          "typeid": 21,
+          "id": "100290",
+          "reference_secondary": {
+            "FacultyName": "Rektörlük",
+            "FullName": "NECİP GÖKHAN  TAŞ",
+            "Title": "Lect.",
+            "DepartmentName": "Merkez Laboratuvarları",
+            "FormatedFullNameForSearch": "necip gökhan  taş",
+            "ProgramName": null,
+            "DefaultReference": "Lect. NECİP GÖKHAN  TAŞ, Rektörlük, Merkez Laboratuvarları"
+          },
+          "fullnamewithtitleforsearch": "Öğr.Gör. Necİp Gökhan  Taş",
+          "title_order": 6,
+          "facultyname_primary": "Rektörlük",
+          "subtype_primary": "Öğretim Görevlisi",
+          "networkuserid": 12100290,
+          "corporatename_secondary": "Erzincan Binali Yildirim University",
+          "subtype_secondary": "Lecturer",
+          "enddate": null,
+          "birthplace": null,
+          "corporatename_primary": "Erzincan Binali Yıldırım Üniversitesi",
+          "educationcountryname_primary": [],
+          "name": "NECİP GÖKHAN ",
+          "title_secondary": "Lecturer",
+          "fullnamewithtitle_secondary": "Lect. NECİP GÖKHAN  TAŞ",
+          "begindate_month": null,
+          "programname_primary": null,
+          "begindate_year": null,
+          "title_primary": "Öğretim Görevlisi",
+          "begindate": null,
+          "countryname_primary": [
+            "Türkiye"
+          ],
+          "educationcountryname_secondary": [],
+          "surname": "TAŞ",
+          "@version": "1",
+          "fullnamewithtitle_primary": "Öğr.Gör. NECİP GÖKHAN  TAŞ",
+          "enddate_month": null,
+          "departmentname_primary": "Merkez Laboratuvarları",
+          "departmentname_secondary": "Merkez Laboratuvarları",
+          "@timestamp": "2022-04-19T13:29:00.330Z",
+          "programname_secondary": null
+        }
+      },
+      {
+        "_index": "search",
+        "_type": "Araştırmacılar",
+        "_id": "USR_100295",
+        "_score": 0.0348104,
+        "_source": {
+          "languagename_primary": [],
+          "facultyname_secondary": null,
+          "enddate_year": null,
+          "office": null,
+          "reference_primary": {
+            "FacultyName": null,
+            "FullName": "SENA SEÇER",
+            "Title": "Öğr.Gör.",
+            "DepartmentName": "Yönetim ve Organizasyon Bölümü",
+            "FormatedFullNameForSearch": "sena seçer",
+            "ProgramName": "Lojistik Pr.",
+            "DefaultReference": "Öğr.Gör. SENA SEÇER, Yönetim ve Organizasyon Bölümü"
+          },
+          "type": "User",
+          "isdeleted": false,
+          "countryname_secondary": [
+            "Turkey"
+          ],
+          "languagename_secondary": [],
+          "typeid": 21,
+          "id": "100295",
+          "reference_secondary": {
+            "FacultyName": null,
+            "FullName": "SENA SEÇER",
+            "Title": "Lect.",
+            "DepartmentName": "Yönetim ve Organizasyon Bölümü",
+            "FormatedFullNameForSearch": "sena seçer",
+            "ProgramName": "Lojistik Pr.",
+            "DefaultReference": "Lect. SENA SEÇER, Yönetim ve Organizasyon Bölümü"
+          },
+          "fullnamewithtitleforsearch": "Öğr.Gör. Sena Seçer",
+          "title_order": 6,
+          "facultyname_primary": null,
+          "subtype_primary": "Öğretim Görevlisi",
+          "networkuserid": 12100295,
+          "corporatename_secondary": "Erzincan Binali Yildirim University",
+          "subtype_secondary": "Lecturer",
+          "enddate": null,
+          "birthplace": null,
+          "corporatename_primary": "Erzincan Binali Yıldırım Üniversitesi",
+          "educationcountryname_primary": [],
+          "name": "SENA",
+          "title_secondary": "Lecturer",
+          "fullnamewithtitle_secondary": "Lect. SENA SEÇER",
+          "begindate_month": null,
+          "programname_primary": "Lojistik Pr.",
+          "begindate_year": null,
+          "title_primary": "Öğretim Görevlisi",
+          "begindate": null,
+          "countryname_primary": [
+            "Türkiye"
+          ],
+          "educationcountryname_secondary": [],
+          "surname": "SEÇER",
+          "@version": "1",
+          "fullnamewithtitle_primary": "Öğr.Gör. SENA SEÇER",
+          "enddate_month": null,
+          "departmentname_primary": "Yönetim ve Organizasyon Bölümü",
+          "departmentname_secondary": "Yönetim ve Organizasyon Bölümü",
+          "@timestamp": "2022-04-21T13:29:00.127Z",
+          "programname_secondary": "Lojistik Pr."
+        }
+      },
+      {
+        "_index": "search",
+        "_type": "Araştırmacılar",
+        "_id": "USR_100298",
+        "_score": 0.0348104,
+        "_source": {
+          "languagename_primary": [],
+          "facultyname_secondary": "Sağlık Bilimleri Fakültesi",
+          "enddate_year": null,
+          "office": null,
+          "reference_primary": {
+            "FacultyName": "Sağlık Bilimleri Fakültesi",
+            "FullName": "BUSE NUR GEDİK",
+            "Title": "Arş.Gör.",
+            "DepartmentName": "Hemşirelik Bölümü",
+            "FormatedFullNameForSearch": "buse nur gedik",
+            "ProgramName": "Ruh Sağlığı ve Psikiyatri Hemşireliği Anabilim Dalı",
+            "DefaultReference": "Arş.Gör. BUSE NUR GEDİK, Sağlık Bilimleri Fakültesi, Hemşirelik Bölümü"
+          },
+          "type": "User",
+          "isdeleted": false,
+          "countryname_secondary": [
+            "Turkey"
+          ],
+          "languagename_secondary": [],
+          "typeid": 21,
+          "id": "100298",
+          "reference_secondary": {
+            "FacultyName": "Sağlık Bilimleri Fakültesi",
+            "FullName": "BUSE NUR GEDİK",
+            "Title": "Res. Asst.",
+            "DepartmentName": "Hemşirelik Bölümü",
+            "FormatedFullNameForSearch": "buse nur gedik",
+            "ProgramName": "Ruh Sağlığı ve Psikiyatri Hemşireliği Anabilim Dalı",
+            "DefaultReference": "Res. Asst. BUSE NUR GEDİK, Sağlık Bilimleri Fakültesi, Hemşirelik Bölümü"
+          },
+          "fullnamewithtitleforsearch": "Arş.Gör. Buse Nur Gedİk",
+          "title_order": 11,
+          "facultyname_primary": "Sağlık Bilimleri Fakültesi",
+          "subtype_primary": "Araştırma Görevlisi",
+          "networkuserid": 12100298,
+          "corporatename_secondary": "Erzincan Binali Yildirim University",
+          "subtype_secondary": "Research Assistant",
+          "enddate": null,
+          "birthplace": null,
+          "corporatename_primary": "Erzincan Binali Yıldırım Üniversitesi",
+          "educationcountryname_primary": [],
+          "name": "BUSE NUR",
+          "title_secondary": "Research Assistant",
+          "fullnamewithtitle_secondary": "Res. Asst. BUSE NUR GEDİK",
+          "begindate_month": null,
+          "programname_primary": "Ruh Sağlığı ve Psikiyatri Hemşireliği Anabilim Dalı",
+          "begindate_year": null,
+          "title_primary": "Araştırma Görevlisi",
+          "begindate": null,
+          "countryname_primary": [
+            "Türkiye"
+          ],
+          "educationcountryname_secondary": [],
+          "surname": "GEDİK",
+          "@version": "1",
+          "fullnamewithtitle_primary": "Arş.Gör. BUSE NUR GEDİK",
+          "enddate_month": null,
+          "departmentname_primary": "Hemşirelik Bölümü",
+          "departmentname_secondary": "Hemşirelik Bölümü",
+          "@timestamp": "2022-04-21T13:29:00.127Z",
+          "programname_secondary": "Ruh Sağlığı ve Psikiyatri Hemşireliği Anabilim Dalı"
+        }
+      },
+      {
+        "_index": "search",
+        "_type": "Araştırmacılar",
+        "_id": "USR_100300",
+        "_score": 0.0348104,
+        "_source": {
+          "languagename_primary": [],
+          "facultyname_secondary": "Sağlık Bilimleri Fakültesi",
+          "enddate_year": null,
+          "office": null,
+          "reference_primary": {
+            "FacultyName": "Sağlık Bilimleri Fakültesi",
+            "FullName": "AYŞE ÇAMLİ",
+            "Title": "Arş.Gör.",
+            "DepartmentName": "Beslenme ve Diyetetik Bölümü",
+            "FormatedFullNameForSearch": "ayşe çamli",
+            "ProgramName": "Toplu Beslenme Sistemleri Anabilim Dalı",
+            "DefaultReference": "Arş.Gör. AYŞE ÇAMLİ, Sağlık Bilimleri Fakültesi, Beslenme ve Diyetetik Bölümü"
+          },
+          "type": "User",
+          "isdeleted": false,
+          "countryname_secondary": [
+            "Turkey"
+          ],
+          "languagename_secondary": [],
+          "typeid": 21,
+          "id": "100300",
+          "reference_secondary": {
+            "FacultyName": "Sağlık Bilimleri Fakültesi",
+            "FullName": "AYŞE ÇAMLİ",
+            "Title": "Res. Asst.",
+            "DepartmentName": "Beslenme ve Diyetetik Bölümü",
+            "FormatedFullNameForSearch": "ayşe çamli",
+            "ProgramName": "Toplu Beslenme Sistemleri Anabilim Dalı",
+            "DefaultReference": "Res. Asst. AYŞE ÇAMLİ, Sağlık Bilimleri Fakültesi, Beslenme ve Diyetetik Bölümü"
+          },
+          "fullnamewithtitleforsearch": "Arş.Gör. Ayşe Çamlİ",
+          "title_order": 11,
+          "facultyname_primary": "Sağlık Bilimleri Fakültesi",
+          "subtype_primary": "Araştırma Görevlisi",
+          "networkuserid": 12100300,
+          "corporatename_secondary": "Erzincan Binali Yildirim University",
+          "subtype_secondary": "Research Assistant",
+          "enddate": null,
+          "birthplace": null,
+          "corporatename_primary": "Erzincan Binali Yıldırım Üniversitesi",
+          "educationcountryname_primary": [],
+          "name": "AYŞE",
+          "title_secondary": "Research Assistant",
+          "fullnamewithtitle_secondary": "Res. Asst. AYŞE ÇAMLİ",
+          "begindate_month": null,
+          "programname_primary": "Toplu Beslenme Sistemleri Anabilim Dalı",
+          "begindate_year": null,
+          "title_primary": "Araştırma Görevlisi",
+          "begindate": null,
+          "countryname_primary": [
+            "Türkiye"
+          ],
+          "educationcountryname_secondary": [],
+          "surname": "ÇAMLİ",
+          "@version": "1",
+          "fullnamewithtitle_primary": "Arş.Gör. AYŞE ÇAMLİ",
+          "enddate_month": null,
+          "departmentname_primary": "Beslenme ve Diyetetik Bölümü",
+          "departmentname_secondary": "Beslenme ve Diyetetik Bölümü",
+          "@timestamp": "2022-05-20T11:59:00.352Z",
+          "programname_secondary": "Toplu Beslenme Sistemleri Anabilim Dalı"
+        }
+      },
+      {
+        "_index": "search",
+        "_type": "Araştırmacılar",
+        "_id": "USR_1230",
+        "_score": 0.0348104,
+        "_source": {
+          "languagename_primary": [
+            "İngilizce (C1 İleri)"
+          ],
+          "facultyname_secondary": "Mühendislik-Mimarlık Fakültesi",
+          "enddate_year": null,
+          "office": null,
+          "reference_primary": {
+            "FacultyName": "Mühendislik-Mimarlık Fakültesi",
+            "FullName": "AHMET BARAN",
+            "Title": "Prof.Dr.",
+            "DepartmentName": "Bilgisayar Mühendisliği Bölümü",
+            "FormatedFullNameForSearch": "ahmet baran",
+            "ProgramName": "Bilgisayar Bilimleri Anabilim Dalı",
+            "DefaultReference": "Prof.Dr. AHMET BARAN, Mühendislik-Mimarlık Fakültesi, Bilgisayar Mühendisliği Bölümü"
+          },
+          "type": "User",
+          "isdeleted": false,
+          "countryname_secondary": [
+            "Turkey"
+          ],
+          "languagename_secondary": [
+            "English (C1 Advanced)"
+          ],
+          "typeid": 21,
+          "id": "1230",
+          "reference_secondary": {
+            "FacultyName": "Mühendislik-Mimarlık Fakültesi",
+            "FullName": "AHMET BARAN",
+            "Title": "Prof.",
+            "DepartmentName": "Bilgisayar Mühendisliği Bölümü",
+            "FormatedFullNameForSearch": "ahmet baran",
+            "ProgramName": "Bilgisayar Bilimleri Anabilim Dalı",
+            "DefaultReference": "Prof. AHMET BARAN, Mühendislik-Mimarlık Fakültesi, Bilgisayar Mühendisliği Bölümü"
+          },
+          "fullnamewithtitleforsearch": "Prof.Dr. Ahmet Baran",
+          "title_order": 1,
+          "facultyname_primary": "Mühendislik-Mimarlık Fakültesi",
+          "subtype_primary": "Prof.Dr.",
+          "wostopic": [
+            {
+              "Id": 30,
+              "Name": {
+                "Secondary": "Engineering, Computing & Technology (ENG)",
+                "Current": "Engineering, Computing & Technology (ENG)",
+                "Primary": "Mühendislik, Bilişim ve Teknoloji (ENG)"
+              }
+            },
+            {
+              "Id": 70,
+              "Name": {
+                "Secondary": "Social Sciences (SOC)",
+                "Current": "Social Sciences (SOC)",
+                "Primary": "Sosyal Bilimler (SOC)"
+              }
+            },
+            {
+              "Id": 310,
+              "Name": {
+                "Secondary": "COMPUTER SCIENCE",
+                "Current": "COMPUTER SCIENCE",
+                "Primary": "Bilgisayar Bilimi"
+              }
+            },
+            {
+              "Id": 320,
+              "Name": {
+                "Secondary": "ENGINEERING",
+                "Current": "ENGINEERING",
+                "Primary": "Mühendislik"
+              }
+            },
+            {
+              "Id": 710,
+              "Name": {
+                "Secondary": "ECONOMICS & BUSINESS",
+                "Current": "ECONOMICS & BUSINESS",
+                "Primary": "Ekonomi ve İş"
+              }
+            },
+            {
+              "Id": 720,
+              "Name": {
+                "Secondary": "SOCIAL SCIENCES, GENERAL",
+                "Current": "SOCIAL SCIENCES, GENERAL",
+                "Primary": "Sosyal Bilimler Genel"
+              }
+            },
+            {
+              "Id": 3101,
+              "Name": {
+                "Secondary": "COMPUTER SCIENCE, ARTIFICIAL INTELLIGENCE",
+                "Current": "COMPUTER SCIENCE, ARTIFICIAL INTELLIGENCE",
+                "Primary": "BİLGİSAYAR BİLİMİ, YAPAY ZEKA"
+              }
+            },
+            {
+              "Id": 3102,
+              "Name": {
+                "Secondary": "COMPUTER SCIENCE, THEORY & METHODS",
+                "Current": "COMPUTER SCIENCE, THEORY & METHODS",
+                "Primary": "BİLGİSAYAR BİLİMİ, TEORİ VE YÖNTEM"
+              }
+            },
+            {
+              "Id": 3103,
+              "Name": {
+                "Secondary": "COMPUTER SCIENCE, SOFTWARE ENGINEERING",
+                "Current": "COMPUTER SCIENCE, SOFTWARE ENGINEERING",
+                "Primary": "BİLGİSAYAR BİLİMİ, YAZILIM MÜHENDİSLİĞİ"
+              }
+            },
+            {
+              "Id": 3104,
+              "Name": {
+                "Secondary": "COMPUTER SCIENCE, INTERDISCIPLINARY APPLICATIONS",
+                "Current": "COMPUTER SCIENCE, INTERDISCIPLINARY APPLICATIONS",
+                "Primary": "BİLGİSAYAR BİLİMİ, İNTERDİSİPLİNER UYGULAMALAR"
+              }
+            },
+            {
+              "Id": 3105,
+              "Name": {
+                "Secondary": "COMPUTER SCIENCE, INFORMATION SYSTEMS",
+                "Current": "COMPUTER SCIENCE, INFORMATION SYSTEMS",
+                "Primary": "BİLGİSAYAR BİLİMİ, BİLGİ SİSTEMLERİ"
+              }
+            },
+            {
+              "Id": 3205,
+              "Name": {
+                "Secondary": "TELECOMMUNICATIONS",
+                "Current": "TELECOMMUNICATIONS",
+                "Primary": "TELEKOMÜNİKASYON"
+              }
+            },
+            {
+              "Id": 3206,
+              "Name": {
+                "Secondary": "ROBOTICS",
+                "Current": "ROBOTICS",
+                "Primary": "ROBOT"
+              }
+            },
+            {
+              "Id": 3219,
+              "Name": {
+                "Secondary": "ENGINEERING, ELECTRICAL & ELECTRONIC",
+                "Current": "ENGINEERING, ELECTRICAL & ELECTRONIC",
+                "Primary": "MÜHENDİSLİK, ELEKTRİK VE ELEKTRONİK"
+              }
+            },
+            {
+              "Id": 7101,
+              "Name": {
+                "Secondary": "BUSINESS",
+                "Current": "BUSINESS",
+                "Primary": "İŞ"
+              }
+            },
+            {
+              "Id": 7103,
+              "Name": {
+                "Secondary": "MANAGEMENT",
+                "Current": "MANAGEMENT",
+                "Primary": "YÖNETİM"
+              }
+            },
+            {
+              "Id": 7223,
+              "Name": {
+                "Secondary": "INFORMATION SCIENCE & LIBRARY SCIENCE",
+                "Current": "INFORMATION SCIENCE & LIBRARY SCIENCE",
+                "Primary": "BİLGİ BİLİMİ VE KÜTÜPHANE BİLİMİ"
+              }
+            },
+            {
+              "Id": 7233,
+              "Name": {
+                "Secondary": "SOCIAL SCIENCES, MATHEMATICAL METHODS",
+                "Current": "SOCIAL SCIENCES, MATHEMATICAL METHODS",
+                "Primary": "SOSYAL BİLİMLER, MATEMATİK YÖNTEMLER"
+              }
+            }
+          ],
+          "networkuserid": 12001230,
+          "corporatename_secondary": "Erzincan Binali Yildirim University",
+          "subtype_secondary": "Professor",
+          "enddate": null,
+          "birthplace": "Erzincan",
+          "corporatename_primary": "Erzincan Binali Yıldırım Üniversitesi",
+          "educationcountryname_primary": [
+            "Türkiye"
+          ],
+          "name": "AHMET",
+          "title_secondary": "Professor",
+          "fullnamewithtitle_secondary": "Prof. AHMET BARAN",
+          "begindate_month": null,
+          "programname_primary": "Bilgisayar Bilimleri Anabilim Dalı",
+          "begindate_year": null,
+          "title_primary": "Prof.Dr.",
+          "begindate": null,
+          "countryname_primary": [
+            "Türkiye"
+          ],
+          "educationcountryname_secondary": [
+            "Turkey"
+          ],
+          "surname": "BARAN",
+          "@version": "1",
+          "fullnamewithtitle_primary": "Prof.Dr. AHMET BARAN",
+          "enddate_month": null,
+          "departmentname_primary": "Bilgisayar Mühendisliği Bölümü",
+          "departmentname_secondary": "Bilgisayar Mühendisliği Bölümü",
+          "@timestamp": "2022-05-18T16:59:00.365Z",
+          "programname_secondary": "Bilgisayar Bilimleri Anabilim Dalı"
+        }
+      },
+      {
+        "_index": "search",
+        "_type": "Araştırmacılar",
+        "_id": "USR_1959",
+        "_score": 0.0348104,
+        "_source": {
+          "languagename_primary": [
+            "İngilizce (B1 Orta)"
+          ],
+          "facultyname_secondary": "Eczacılık Fakültesi",
+          "enddate_year": null,
+          "office": "B4-Z13",
+          "reference_primary": {
+            "FacultyName": "Eczacılık Fakültesi",
+            "FullName": "CÜNEYT TÜRKEŞ",
+            "Title": "Doç.Dr.",
+            "DepartmentName": "Temel Eczacılık Bilimleri Bölümü",
+            "FormatedFullNameForSearch": "cüneyt türkeş",
+            "ProgramName": "Biyokimya Anabilim Dalı",
+            "DefaultReference": "Doç.Dr. CÜNEYT TÜRKEŞ, Eczacılık Fakültesi, Temel Eczacılık Bilimleri Bölümü"
+          },
+          "type": "User",
+          "isdeleted": false,
+          "countryname_secondary": [
+            "Turkey"
+          ],
+          "languagename_secondary": [
+            "English (B1 Intermediate)"
+          ],
+          "typeid": 21,
+          "id": "1959",
+          "reference_secondary": {
+            "FacultyName": "Eczacılık Fakültesi",
+            "FullName": "CÜNEYT TÜRKEŞ",
+            "Title": "Assoc. Prof.",
+            "DepartmentName": "Temel Eczacılık Bilimleri Bölümü",
+            "FormatedFullNameForSearch": "cüneyt türkeş",
+            "ProgramName": "Biyokimya Anabilim Dalı",
+            "DefaultReference": "Assoc. Prof. CÜNEYT TÜRKEŞ, Eczacılık Fakültesi, Temel Eczacılık Bilimleri Bölümü"
+          },
+          "fullnamewithtitleforsearch": "Doç.Dr. Cüneyt Türkeş",
+          "title_order": 2,
+          "facultyname_primary": "Eczacılık Fakültesi",
+          "subtype_primary": "Doç.Dr.",
+          "wostopic": [
+            {
+              "Id": 6207,
+              "Name": {
+                "Secondary": "BIOCHEMICAL RESEARCH METHODS",
+                "Current": "BİYOKİMYASAL ARAŞTIRMA YÖNTEMLERİ",
+                "Primary": "BİYOKİMYASAL ARAŞTIRMA YÖNTEMLERİ"
+              }
+            }
+          ],
+          "networkuserid": 12001959,
+          "corporatename_secondary": "Erzincan Binali Yildirim University",
+          "subtype_secondary": "Associate Professor",
+          "enddate": null,
+          "birthplace": "Erzincan",
+          "corporatename_primary": "Erzincan Binali Yıldırım Üniversitesi",
+          "educationcountryname_primary": [
+            "Türkiye"
+          ],
+          "name": "CÜNEYT",
+          "title_secondary": "Associate Professor",
+          "fullnamewithtitle_secondary": "Assoc. Prof. CÜNEYT TÜRKEŞ",
+          "begindate_month": null,
+          "programname_primary": "Biyokimya Anabilim Dalı",
+          "begindate_year": null,
+          "title_primary": "Doç.Dr.",
+          "begindate": null,
+          "countryname_primary": [
+            "Türkiye"
+          ],
+          "educationcountryname_secondary": [
+            "Turkey"
+          ],
+          "surname": "TÜRKEŞ",
+          "@version": "1",
+          "fullnamewithtitle_primary": "Doç.Dr. CÜNEYT TÜRKEŞ",
+          "enddate_month": null,
+          "departmentname_primary": "Temel Eczacılık Bilimleri Bölümü",
+          "departmentname_secondary": "Temel Eczacılık Bilimleri Bölümü",
+          "@timestamp": "2022-05-28T00:29:00.323Z",
+          "programname_secondary": "Biyokimya Anabilim Dalı"
+        }
+      },
+      {
+        "_index": "search",
+        "_type": "Araştırmacılar",
+        "_id": "USR_100139",
+        "_score": 0.0348104,
+        "_source": {
+          "languagename_primary": [
+            "İngilizce (B2 Orta Üstü)"
+          ],
+          "facultyname_secondary": "Tıp Fakültesi",
+          "enddate_year": null,
+          "office": null,
+          "reference_primary": {
+            "FacultyName": "Tıp Fakültesi",
+            "FullName": "SEVLER YILDIZ",
+            "Title": "Dr.Öğr.Üyesi",
+            "DepartmentName": "Dahili Tıp Bilimleri Bölümü",
+            "FormatedFullNameForSearch": "sevler yıldız",
+            "ProgramName": "Ruh Sağlığı ve Hastalıkları Anabilim Dalı",
+            "DefaultReference": "Dr.Öğr.Üyesi SEVLER YILDIZ, Tıp Fakültesi, Dahili Tıp Bilimleri Bölümü"
+          },
+          "type": "User",
+          "isdeleted": false,
+          "countryname_secondary": [
+            "Turkey"
+          ],
+          "languagename_secondary": [
+            "English (B2 Upper Intermediate)"
+          ],
+          "typeid": 21,
+          "id": "100139",
+          "reference_secondary": {
+            "FacultyName": "Tıp Fakültesi",
+            "FullName": "SEVLER YILDIZ",
+            "Title": "Asst. Prof.",
+            "DepartmentName": "Dahili Tıp Bilimleri Bölümü",
+            "FormatedFullNameForSearch": "sevler yildiz",
+            "ProgramName": "Ruh Sağlığı ve Hastalıkları Anabilim Dalı",
+            "DefaultReference": "Asst. Prof. SEVLER YILDIZ, Tıp Fakültesi, Dahili Tıp Bilimleri Bölümü"
+          },
+          "fullnamewithtitleforsearch": "Dr.Öğr.Üyesi Sevler Yildiz",
+          "title_order": 3,
+          "facultyname_primary": "Tıp Fakültesi",
+          "subtype_primary": "Dr.Öğr.Üyesi",
+          "wostopic": [
+            {
+              "Id": 2201,
+              "Name": {
+                "Secondary": "PSYCHIATRY",
+                "Current": "PSİKİYATRİ",
+                "Primary": "PSİKİYATRİ"
+              }
+            }
+          ],
+          "networkuserid": 12100139,
+          "corporatename_secondary": "Erzincan Binali Yildirim University",
+          "subtype_secondary": "Assistant Professor",
+          "enddate": null,
+          "birthplace": null,
+          "corporatename_primary": "Erzincan Binali Yıldırım Üniversitesi",
+          "educationcountryname_primary": [
+            "Türkiye"
+          ],
+          "name": "SEVLER",
+          "title_secondary": "Assistant Professor",
+          "fullnamewithtitle_secondary": "Asst. Prof. SEVLER YILDIZ",
+          "begindate_month": null,
+          "programname_primary": "Ruh Sağlığı ve Hastalıkları Anabilim Dalı",
+          "begindate_year": null,
+          "title_primary": "Dr.Öğr.Üyesi",
+          "begindate": null,
+          "countryname_primary": [
+            "Türkiye"
+          ],
+          "educationcountryname_secondary": [
+            "Turkey"
+          ],
+          "surname": "YILDIZ",
+          "@version": "1",
+          "fullnamewithtitle_primary": "Dr.Öğr.Üyesi SEVLER YILDIZ",
+          "enddate_month": null,
+          "departmentname_primary": "Dahili Tıp Bilimleri Bölümü",
+          "departmentname_secondary": "Dahili Tıp Bilimleri Bölümü",
+          "@timestamp": "2022-05-23T12:59:00.189Z",
+          "programname_secondary": "Ruh Sağlığı ve Hastalıkları Anabilim Dalı"
+        }
+      },
+      {
+        "_index": "search",
+        "_type": "Araştırmacılar",
+        "_id": "USR_100282",
+        "_score": 0.0348104,
+        "_source": {
+          "languagename_primary": [],
+          "facultyname_secondary": null,
+          "enddate_year": null,
+          "office": null,
+          "reference_primary": {
+            "FacultyName": null,
+            "FullName": "ELİF  ÖZER",
+            "Title": "Öğr.Gör.",
+            "DepartmentName": "Tıbbı Hizmetler ve Teknikler Bölümü",
+            "FormatedFullNameForSearch": "elif  özer",
+            "ProgramName": "Tıbbı Dokümantasyon ve Sekreterlik Pr.",
+            "DefaultReference": "Öğr.Gör. ELİF  ÖZER, Tıbbı Hizmetler ve Teknikler Bölümü"
+          },
+          "type": "User",
+          "isdeleted": false,
+          "countryname_secondary": [
+            "Turkey"
+          ],
+          "languagename_secondary": [],
+          "typeid": 21,
+          "id": "100282",
+          "reference_secondary": {
+            "FacultyName": null,
+            "FullName": "ELİF  ÖZER",
+            "Title": "Lect.",
+            "DepartmentName": "Tıbbı Hizmetler ve Teknikler Bölümü",
+            "FormatedFullNameForSearch": "elif  özer",
+            "ProgramName": "Tıbbı Dokümantasyon ve Sekreterlik Pr.",
+            "DefaultReference": "Lect. ELİF  ÖZER, Tıbbı Hizmetler ve Teknikler Bölümü"
+          },
+          "fullnamewithtitleforsearch": "Öğr.Gör. Elİf  Özer",
+          "title_order": 6,
+          "facultyname_primary": null,
+          "subtype_primary": "Öğretim Görevlisi",
+          "networkuserid": 12100282,
+          "corporatename_secondary": "Erzincan Binali Yildirim University",
+          "subtype_secondary": "Lecturer",
+          "enddate": null,
+          "birthplace": null,
+          "corporatename_primary": "Erzincan Binali Yıldırım Üniversitesi",
+          "educationcountryname_primary": [],
+          "name": "ELİF ",
+          "title_secondary": "Lecturer",
+          "fullnamewithtitle_secondary": "Lect. ELİF  ÖZER",
+          "begindate_month": null,
+          "programname_primary": "Tıbbı Dokümantasyon ve Sekreterlik Pr.",
+          "begindate_year": null,
+          "title_primary": "Öğretim Görevlisi",
+          "begindate": null,
+          "countryname_primary": [
+            "Türkiye"
+          ],
+          "educationcountryname_secondary": [],
+          "surname": "ÖZER",
+          "@version": "1",
+          "fullnamewithtitle_primary": "Öğr.Gör. ELİF  ÖZER",
+          "enddate_month": null,
+          "departmentname_primary": "Tıbbı Hizmetler ve Teknikler Bölümü",
+          "departmentname_secondary": "Tıbbı Hizmetler ve Teknikler Bölümü",
+          "@timestamp": "2022-06-16T14:29:00.318Z",
+          "programname_secondary": "Tıbbı Dokümantasyon ve Sekreterlik Pr."
+        }
+      },
+      {
+        "_index": "search",
+        "_type": "Araştırmacılar",
+        "_id": "USR_1374",
+        "_score": 0.0348104,
+        "_source": {
+          "languagename_primary": [
+            "Almanca (B1 Orta)",
+            "İngilizce (B2 Orta Üstü)"
+          ],
+          "facultyname_secondary": "Hukuk Fakültesi",
+          "enddate_year": null,
+          "office": "56",
+          "reference_primary": {
+            "FacultyName": "Hukuk Fakültesi",
+            "FullName": "NURTEN ÖZTÜRK",
+            "Title": "Dr.Öğr.Üyesi",
+            "DepartmentName": "Kamu Hukuku Bölümü",
+            "FormatedFullNameForSearch": "nurten öztürk",
+            "ProgramName": "Ceza ve Ceza Usulü Hukuku Anabilim Dalı",
+            "DefaultReference": "Dr.Öğr.Üyesi NURTEN ÖZTÜRK, Hukuk Fakültesi, Kamu Hukuku Bölümü"
+          },
+          "type": "User",
+          "isdeleted": false,
+          "countryname_secondary": [
+            "Turkey"
+          ],
+          "languagename_secondary": [
+            "English (B2 Upper Intermediate)",
+            "German (B1 Intermediate)"
+          ],
+          "typeid": 21,
+          "id": "1374",
+          "reference_secondary": {
+            "FacultyName": "Hukuk Fakültesi",
+            "FullName": "NURTEN ÖZTÜRK",
+            "Title": "Asst. Prof.",
+            "DepartmentName": "Kamu Hukuku Bölümü",
+            "FormatedFullNameForSearch": "nurten öztürk",
+            "ProgramName": "Ceza ve Ceza Usulü Hukuku Anabilim Dalı",
+            "DefaultReference": "Asst. Prof. NURTEN ÖZTÜRK, Hukuk Fakültesi, Kamu Hukuku Bölümü"
+          },
+          "fullnamewithtitleforsearch": "Dr.Öğr.Üyesi Nurten Öztürk",
+          "title_order": 3,
+          "facultyname_primary": "Hukuk Fakültesi",
+          "subtype_primary": "Dr.Öğr.Üyesi",
+          "wostopic": [
+            {
+              "Id": 70,
+              "Name": {
+                "Secondary": "Social Sciences (SOC)",
+                "Current": "Sosyal Bilimler (SOC)",
+                "Primary": "Sosyal Bilimler (SOC)"
+              }
+            }
+          ],
+          "networkuserid": 12001374,
+          "corporatename_secondary": "Erzincan Binali Yildirim University",
+          "subtype_secondary": "Assistant Professor",
+          "enddate": null,
+          "birthplace": "Hekimhan",
+          "corporatename_primary": "Erzincan Binali Yıldırım Üniversitesi",
+          "educationcountryname_primary": [
+            "Almanya",
+            "Türkiye"
+          ],
+          "name": "NURTEN",
+          "title_secondary": "Assistant Professor",
+          "fullnamewithtitle_secondary": "Asst. Prof. NURTEN ÖZTÜRK",
+          "begindate_month": null,
+          "programname_primary": "Ceza ve Ceza Usulü Hukuku Anabilim Dalı",
+          "begindate_year": null,
+          "title_primary": "Dr.Öğr.Üyesi",
+          "begindate": null,
+          "countryname_primary": [
+            "Türkiye"
+          ],
+          "educationcountryname_secondary": [
+            "Germany",
+            "Turkey"
+          ],
+          "surname": "ÖZTÜRK",
+          "@version": "1",
+          "fullnamewithtitle_primary": "Dr.Öğr.Üyesi NURTEN ÖZTÜRK",
+          "enddate_month": null,
+          "departmentname_primary": "Kamu Hukuku Bölümü",
+          "departmentname_secondary": "Kamu Hukuku Bölümü",
+          "@timestamp": "2022-06-16T16:29:00.312Z",
+          "programname_secondary": "Ceza ve Ceza Usulü Hukuku Anabilim Dalı"
+        }
+      },
+      {
+        "_index": "search",
+        "_type": "Araştırmacılar",
+        "_id": "USR_1879",
+        "_score": 0.0348104,
+        "_source": {
+          "languagename_primary": [
+            "İngilizce (C1 İleri)"
+          ],
+          "facultyname_secondary": "Rektörlük",
+          "enddate_year": null,
+          "office": "Erzincan Üniversitesi Yabancı Diller YO",
+          "reference_primary": {
+            "FacultyName": "Rektörlük",
+            "FullName": "TUBA ÖZTURAN",
+            "Title": "Öğr.Gör.",
+            "DepartmentName": null,
+            "FormatedFullNameForSearch": "tuba özturan",
+            "ProgramName": null,
+            "DefaultReference": "Öğr.Gör. TUBA ÖZTURAN, Rektörlük"
+          },
+          "type": "User",
+          "isdeleted": false,
+          "countryname_secondary": [
+            "Turkey"
+          ],
+          "languagename_secondary": [
+            "English (C1 Advanced)"
+          ],
+          "typeid": 21,
+          "id": "1879",
+          "reference_secondary": {
+            "FacultyName": "Rektörlük",
+            "FullName": "TUBA ÖZTURAN",
+            "Title": "Lect.",
+            "DepartmentName": null,
+            "FormatedFullNameForSearch": "tuba özturan",
+            "ProgramName": null,
+            "DefaultReference": "Lect. TUBA ÖZTURAN, Rektörlük"
+          },
+          "fullnamewithtitleforsearch": "Öğr.Gör. Tuba Özturan",
+          "title_order": 6,
+          "facultyname_primary": "Rektörlük",
+          "subtype_primary": "Öğretim Görevlisi",
+          "wostopic": [
+            {
+              "Id": 70,
+              "Name": {
+                "Secondary": "Social Sciences (SOC)",
+                "Current": "Sosyal Bilimler (SOC)",
+                "Primary": "Sosyal Bilimler (SOC)"
+              }
+            },
+            {
+              "Id": 720,
+              "Name": {
+                "Secondary": "SOCIAL SCIENCES, GENERAL",
+                "Current": "Sosyal Bilimler Genel",
+                "Primary": "Sosyal Bilimler Genel"
+              }
+            },
+            {
+              "Id": 7210,
+              "Name": {
+                "Secondary": "EDUCATION & EDUCATIONAL RESEARCH",
+                "Current": "EĞİTİM VE EĞİTİM ARAŞTIRMASI",
+                "Primary": "EĞİTİM VE EĞİTİM ARAŞTIRMASI"
+              }
+            }
+          ],
+          "networkuserid": 12001879,
+          "corporatename_secondary": "Erzincan Binali Yildirim University",
+          "subtype_secondary": "Lecturer",
+          "enddate": null,
+          "birthplace": "Erzincan",
+          "corporatename_primary": "Erzincan Binali Yıldırım Üniversitesi",
+          "educationcountryname_primary": [
+            "Türkiye"
+          ],
+          "name": "TUBA",
+          "title_secondary": "Lecturer",
+          "fullnamewithtitle_secondary": "Lect. TUBA ÖZTURAN",
+          "begindate_month": null,
+          "programname_primary": null,
+          "begindate_year": null,
+          "title_primary": "Öğretim Görevlisi",
+          "begindate": null,
+          "countryname_primary": [
+            "Türkiye"
+          ],
+          "educationcountryname_secondary": [
+            "Turkey"
+          ],
+          "surname": "ÖZTURAN",
+          "@version": "1",
+          "fullnamewithtitle_primary": "Öğr.Gör. TUBA ÖZTURAN",
+          "enddate_month": null,
+          "departmentname_primary": null,
+          "departmentname_secondary": null,
+          "@timestamp": "2022-06-07T14:29:00.323Z",
+          "programname_secondary": null
+        }
+      },
+      {
+        "_index": "search",
+        "_type": "Araştırmacılar",
+        "_id": "USR_2223",
+        "_score": 0.0348104,
+        "_source": {
+          "languagename_primary": [],
+          "facultyname_secondary": "Tıp Fakültesi",
+          "enddate_year": null,
+          "office": null,
+          "reference_primary": {
+            "FacultyName": "Tıp Fakültesi",
+            "FullName": "ÖZLEM KADIRHAN",
+            "Title": "Arş.Gör.",
+            "DepartmentName": "Dahili Tıp Bilimleri Bölümü",
+            "FormatedFullNameForSearch": "özlem kadırhan",
+            "ProgramName": "Radyoloji Anabilim Dalı",
+            "DefaultReference": "Arş.Gör. ÖZLEM KADIRHAN, Tıp Fakültesi, Dahili Tıp Bilimleri Bölümü"
+          },
+          "type": "User",
+          "isdeleted": false,
+          "countryname_secondary": [
+            "Turkey"
+          ],
+          "languagename_secondary": [],
+          "typeid": 21,
+          "id": "2223",
+          "reference_secondary": {
+            "FacultyName": "Tıp Fakültesi",
+            "FullName": "ÖZLEM KADIRHAN",
+            "Title": "Res. Asst.",
+            "DepartmentName": "Dahili Tıp Bilimleri Bölümü",
+            "FormatedFullNameForSearch": "özlem kadirhan",
+            "ProgramName": "Radyoloji Anabilim Dalı",
+            "DefaultReference": "Res. Asst. ÖZLEM KADIRHAN, Tıp Fakültesi, Dahili Tıp Bilimleri Bölümü"
+          },
+          "fullnamewithtitleforsearch": "Arş.Gör. Özlem Kadirhan",
+          "title_order": 11,
+          "facultyname_primary": "Tıp Fakültesi",
+          "subtype_primary": "Araştırma Görevlisi",
+          "wostopic": [],
+          "networkuserid": 12002223,
+          "corporatename_secondary": "Erzincan Binali Yildirim University",
+          "subtype_secondary": "Research Assistant",
+          "enddate": null,
+          "birthplace": "Diğer",
+          "corporatename_primary": "Erzincan Binali Yıldırım Üniversitesi",
+          "educationcountryname_primary": [],
+          "name": "ÖZLEM",
+          "title_secondary": "Research Assistant",
+          "fullnamewithtitle_secondary": "Res. Asst. ÖZLEM KADIRHAN",
+          "begindate_month": null,
+          "programname_primary": "Radyoloji Anabilim Dalı",
+          "begindate_year": null,
+          "title_primary": "Araştırma Görevlisi",
+          "begindate": null,
+          "countryname_primary": [
+            "Türkiye"
+          ],
+          "educationcountryname_secondary": [],
+          "surname": "KADIRHAN",
+          "@version": "1",
+          "fullnamewithtitle_primary": "Arş.Gör. ÖZLEM KADIRHAN",
+          "enddate_month": null,
+          "departmentname_primary": "Dahili Tıp Bilimleri Bölümü",
+          "departmentname_secondary": "Dahili Tıp Bilimleri Bölümü",
+          "@timestamp": "2022-06-17T14:59:00.228Z",
+          "programname_secondary": "Radyoloji Anabilim Dalı"
+        }
+      },
+      {
+        "_index": "search",
+        "_type": "Araştırmacılar",
+        "_id": "USR_2158",
+        "_score": 0.0348104,
+        "_source": {
+          "languagename_primary": [],
+          "facultyname_secondary": "Sağlık Hizmetleri Meslek Yüksekokulu",
+          "enddate_year": null,
+          "office": null,
+          "reference_primary": {
+            "FacultyName": "Sağlık Hizmetleri Meslek Yüksekokulu",
+            "FullName": "SİBEL DOĞAN",
+            "Title": "Doç.Dr.",
+            "DepartmentName": "Tıbbi Hizmetler ve Teknikler Bölümü",
+            "FormatedFullNameForSearch": "sibel doğan",
+            "ProgramName": "Optisyenlik Prg.",
+            "DefaultReference": "Doç.Dr. SİBEL DOĞAN, Sağlık Hizmetleri Meslek Yüksekokulu, Tıbbi Hizmetler ve Teknikler Bölümü"
+          },
+          "type": "User",
+          "isdeleted": false,
+          "countryname_secondary": [
+            "Turkey"
+          ],
+          "languagename_secondary": [],
+          "typeid": 21,
+          "id": "2158",
+          "reference_secondary": {
+            "FacultyName": "Sağlık Hizmetleri Meslek Yüksekokulu",
+            "FullName": "SİBEL DOĞAN",
+            "Title": "Assoc. Prof.",
+            "DepartmentName": "Tıbbi Hizmetler ve Teknikler Bölümü",
+            "FormatedFullNameForSearch": "sibel doğan",
+            "ProgramName": "Optisyenlik Prg.",
+            "DefaultReference": "Assoc. Prof. SİBEL DOĞAN, Sağlık Hizmetleri Meslek Yüksekokulu, Tıbbi Hizmetler ve Teknikler Bölümü"
+          },
+          "fullnamewithtitleforsearch": "Doç.Dr. Sİbel Doğan",
+          "title_order": 2,
+          "facultyname_primary": "Sağlık Hizmetleri Meslek Yüksekokulu",
+          "subtype_primary": "Doç.Dr.",
+          "wostopic": [
+            {
+              "Id": 10,
+              "Name": {
+                "Secondary": "Agriculture & Environment Sciences (AGE)",
+                "Current": "Tarım ve Çevre Bilimleri (AGE)",
+                "Primary": "Tarım ve Çevre Bilimleri (AGE)"
+              }
+            },
+            {
+              "Id": 60,
+              "Name": {
+                "Secondary": "Life Sciences (LIFE)",
+                "Current": "Yaşam Bilimleri (LIFE)",
+                "Primary": "Yaşam Bilimleri (LIFE)"
+              }
+            },
+            {
+              "Id": 110,
+              "Name": {
+                "Secondary": "PLANT & ANIMAL SCIENCE",
+                "Current": "Bitki ve Hayvan Bilimleri",
+                "Primary": "Bitki ve Hayvan Bilimleri"
+              }
+            },
+            {
+              "Id": 620,
+              "Name": {
+                "Secondary": "BIOLOGY & BIOCHEMISTRY",
+                "Current": "Biyoloji ve Biyokimya",
+                "Primary": "Biyoloji ve Biyokimya"
+              }
+            },
+            {
+              "Id": 1102,
+              "Name": {
+                "Secondary": "ZOOLOGY",
+                "Current": "ZOOLOJİ",
+                "Primary": "ZOOLOJİ"
+              }
+            },
+            {
+              "Id": 6211,
+              "Name": {
+                "Secondary": "BIOLOGY",
+                "Current": "BİYOLOJİ",
+                "Primary": "BİYOLOJİ"
+              }
+            }
+          ],
+          "networkuserid": 12002158,
+          "corporatename_secondary": "Erzincan Binali Yildirim University",
+          "subtype_secondary": "Associate Professor",
+          "enddate": null,
+          "birthplace": "Elazığ",
+          "corporatename_primary": "Erzincan Binali Yıldırım Üniversitesi",
+          "educationcountryname_primary": [
+            "Türkiye"
+          ],
+          "name": "SİBEL",
+          "title_secondary": "Associate Professor",
+          "fullnamewithtitle_secondary": "Assoc. Prof. SİBEL DOĞAN",
+          "begindate_month": null,
+          "programname_primary": "Optisyenlik Prg.",
+          "begindate_year": null,
+          "title_primary": "Doç.Dr.",
+          "begindate": null,
+          "countryname_primary": [
+            "Türkiye"
+          ],
+          "educationcountryname_secondary": [
+            "Turkey"
+          ],
+          "surname": "DOĞAN",
+          "@version": "1",
+          "fullnamewithtitle_primary": "Doç.Dr. SİBEL DOĞAN",
+          "enddate_month": null,
+          "departmentname_primary": "Tıbbi Hizmetler ve Teknikler Bölümü",
+          "departmentname_secondary": "Tıbbi Hizmetler ve Teknikler Bölümü",
+          "@timestamp": "2022-06-17T18:59:00.079Z",
+          "programname_secondary": "Optisyenlik Prg."
+        }
+      },
+      {
+        "_index": "search",
+        "_type": "Araştırmacılar",
+        "_id": "USR_1856",
+        "_score": 0.0348104,
+        "_source": {
+          "languagename_primary": [
+            "İngilizce (B2 Orta Üstü)"
+          ],
+          "facultyname_secondary": "Mühendislik-Mimarlık Fakültesi",
+          "enddate_year": null,
+          "office": "C1-108",
+          "reference_primary": {
+            "FacultyName": "Mühendislik-Mimarlık Fakültesi",
+            "FullName": "HALİT ALPEREN BULUT",
+            "Title": "Arş.Gör.Dr.",
+            "DepartmentName": "İnşaat Mühendisliği Bölümü",
+            "FormatedFullNameForSearch": "halit alperen bulut",
+            "ProgramName": "Yapı Malzemeleri Anabilim Dalı",
+            "DefaultReference": "Arş.Gör.Dr. HALİT ALPEREN BULUT, Mühendislik-Mimarlık Fakültesi, İnşaat Mühendisliği Bölümü"
+          },
+          "type": "User",
+          "isdeleted": false,
+          "countryname_secondary": [
+            "Turkey"
+          ],
+          "languagename_secondary": [
+            "English (B2 Upper Intermediate)"
+          ],
+          "typeid": 21,
+          "id": "1856",
+          "reference_secondary": {
+            "FacultyName": "Mühendislik-Mimarlık Fakültesi",
+            "FullName": "HALİT ALPEREN BULUT",
+            "Title": "Res. Asst. PhD",
+            "DepartmentName": "İnşaat Mühendisliği Bölümü",
+            "FormatedFullNameForSearch": "halit alperen bulut",
+            "ProgramName": "Yapı Malzemeleri Anabilim Dalı",
+            "DefaultReference": "Res. Asst. PhD HALİT ALPEREN BULUT, Mühendislik-Mimarlık Fakültesi, İnşaat Mühendisliği Bölümü"
+          },
+          "fullnamewithtitleforsearch": "Arş.Gör. Halİt Alperen Bulut",
+          "title_order": 11,
+          "facultyname_primary": "Mühendislik-Mimarlık Fakültesi",
+          "subtype_primary": "Araştırma Görevlisi",
+          "wostopic": [
+            {
+              "Id": 30,
+              "Name": {
+                "Secondary": "Engineering, Computing & Technology (ENG)",
+                "Current": "Mühendislik, Bilişim ve Teknoloji (ENG)",
+                "Primary": "Mühendislik, Bilişim ve Teknoloji (ENG)"
+              }
+            },
+            {
+              "Id": 320,
+              "Name": {
+                "Secondary": "ENGINEERING",
+                "Current": "Mühendislik",
+                "Primary": "Mühendislik"
+              }
+            },
+            {
+              "Id": 3220,
+              "Name": {
+                "Secondary": "ENGINEERING, CIVIL",
+                "Current": "MÜHENDİSLİK, SİVİL",
+                "Primary": "MÜHENDİSLİK, SİVİL"
+              }
+            },
+            {
+              "Id": 3225,
+              "Name": {
+                "Secondary": "CONSTRUCTION & BUILDING TECHNOLOGY",
+                "Current": "İNŞAAT VE YAPI TEKNOLOJİSİ",
+                "Primary": "İNŞAAT VE YAPI TEKNOLOJİSİ"
+              }
+            }
+          ],
+          "networkuserid": 12001856,
+          "corporatename_secondary": "Erzincan Binali Yildirim University",
+          "subtype_secondary": "Research Assistant",
+          "enddate": null,
+          "birthplace": "Erzincan",
+          "corporatename_primary": "Erzincan Binali Yıldırım Üniversitesi",
+          "educationcountryname_primary": [
+            "Türkiye"
+          ],
+          "name": "HALİT ALPEREN",
+          "title_secondary": "Research Assistant",
+          "fullnamewithtitle_secondary": "Res. Asst. HALİT ALPEREN BULUT",
+          "begindate_month": null,
+          "programname_primary": "Yapı Malzemeleri Anabilim Dalı",
+          "begindate_year": null,
+          "title_primary": "Araştırma Görevlisi",
+          "begindate": null,
+          "countryname_primary": [
+            "Türkiye"
+          ],
+          "educationcountryname_secondary": [
+            "Turkey"
+          ],
+          "surname": "BULUT",
+          "@version": "1",
+          "fullnamewithtitle_primary": "Arş.Gör. HALİT ALPEREN BULUT",
+          "enddate_month": null,
+          "departmentname_primary": "İnşaat Mühendisliği Bölümü",
+          "departmentname_secondary": "İnşaat Mühendisliği Bölümü",
+          "@timestamp": "2022-06-18T13:59:00.154Z",
+          "programname_secondary": "Yapı Malzemeleri Anabilim Dalı"
+        }
+      },
+      {
+        "_index": "search",
+        "_type": "Araştırmacılar",
+        "_id": "USR_1951",
+        "_score": 0.0348104,
+        "_source": {
+          "languagename_primary": [],
+          "facultyname_secondary": "Spor Bilimleri Fakültesi",
+          "enddate_year": null,
+          "office": "Eğitim Fakültesi Binası 2. Kat Spor Bilimleri Fakültesi A4-204",
+          "reference_primary": {
+            "FacultyName": "Spor Bilimleri Fakültesi",
+            "FullName": "SİBEL TETİK",
+            "Title": "Öğr.Gör.Dr.",
+            "DepartmentName": "Spor Yöneticiliği Bölümü",
+            "FormatedFullNameForSearch": "sibel tetik",
+            "ProgramName": null,
+            "DefaultReference": "Öğr.Gör.Dr. SİBEL TETİK, Spor Bilimleri Fakültesi, Spor Yöneticiliği Bölümü"
+          },
+          "type": "User",
+          "isdeleted": false,
+          "countryname_secondary": [
+            "Turkey"
+          ],
+          "languagename_secondary": [],
+          "typeid": 21,
+          "id": "1951",
+          "reference_secondary": {
+            "FacultyName": "Spor Bilimleri Fakültesi",
+            "FullName": "SİBEL TETİK",
+            "Title": "Lect. PhD",
+            "DepartmentName": "Spor Yöneticiliği Bölümü",
+            "FormatedFullNameForSearch": "sibel tetik",
+            "ProgramName": null,
+            "DefaultReference": "Lect. PhD SİBEL TETİK, Spor Bilimleri Fakültesi, Spor Yöneticiliği Bölümü"
+          },
+          "fullnamewithtitleforsearch": "Öğr.Gör. Sİbel Tetİk",
+          "title_order": 6,
+          "facultyname_primary": "Spor Bilimleri Fakültesi",
+          "subtype_primary": "Öğretim Görevlisi",
+          "wostopic": [
+            {
+              "Id": 7202,
+              "Name": {
+                "Secondary": "SPORT SCIENCES",
+                "Current": "SPOR BİLİMLERİ",
+                "Primary": "SPOR BİLİMLERİ"
+              }
+            }
+          ],
+          "networkuserid": 12001951,
+          "corporatename_secondary": "Erzincan Binali Yildirim University",
+          "subtype_secondary": "Lecturer",
+          "enddate": null,
+          "birthplace": "Samsun",
+          "corporatename_primary": "Erzincan Binali Yıldırım Üniversitesi",
+          "educationcountryname_primary": [
+            "Türkiye"
+          ],
+          "name": "SİBEL",
+          "title_secondary": "Lecturer",
+          "fullnamewithtitle_secondary": "Lect. SİBEL TETİK",
+          "begindate_month": null,
+          "programname_primary": null,
+          "begindate_year": null,
+          "title_primary": "Öğretim Görevlisi",
+          "begindate": null,
+          "countryname_primary": [
+            "Türkiye"
+          ],
+          "educationcountryname_secondary": [
+            "Turkey"
+          ],
+          "surname": "TETİK",
+          "@version": "1",
+          "fullnamewithtitle_primary": "Öğr.Gör. SİBEL TETİK",
+          "enddate_month": null,
+          "departmentname_primary": "Spor Yöneticiliği Bölümü",
+          "departmentname_secondary": "Spor Yöneticiliği Bölümü",
+          "@timestamp": "2022-06-19T17:59:00.114Z",
+          "programname_secondary": null
+        }
+      },
+      {
+        "_index": "search",
+        "_type": "Araştırmacılar",
+        "_id": "USR_1452",
+        "_score": 0.0348104,
+        "_source": {
+          "languagename_primary": [
+            "İngilizce (B2 Orta Üstü)"
+          ],
+          "facultyname_secondary": "Hukuk Fakültesi",
+          "enddate_year": null,
+          "office": "31",
+          "reference_primary": {
+            "FacultyName": "Hukuk Fakültesi",
+            "FullName": "MUHAMMET KOÇAKGÖL",
+            "Title": "Arş.Gör.Dr.",
+            "DepartmentName": "Kamu Hukuku Bölümü",
+            "FormatedFullNameForSearch": "muhammet koçakgöl",
+            "ProgramName": "Hukuk Felsefesi ve Sosyolojisi Anabilim Dalı",
+            "DefaultReference": "Arş.Gör.Dr. MUHAMMET KOÇAKGÖL, Hukuk Fakültesi, Kamu Hukuku Bölümü"
+          },
+          "type": "User",
+          "isdeleted": false,
+          "countryname_secondary": [
+            "Turkey"
+          ],
+          "languagename_secondary": [
+            "English (B2 Upper Intermediate)"
+          ],
+          "typeid": 21,
+          "id": "1452",
+          "reference_secondary": {
+            "FacultyName": "Hukuk Fakültesi",
+            "FullName": "MUHAMMET KOÇAKGÖL",
+            "Title": "Res. Asst. PhD",
+            "DepartmentName": "Kamu Hukuku Bölümü",
+            "FormatedFullNameForSearch": "muhammet koçakgöl",
+            "ProgramName": "Hukuk Felsefesi ve Sosyolojisi Anabilim Dalı",
+            "DefaultReference": "Res. Asst. PhD MUHAMMET KOÇAKGÖL, Hukuk Fakültesi, Kamu Hukuku Bölümü"
+          },
+          "fullnamewithtitleforsearch": "Arş.Gör. Muhammet Koçakgöl",
+          "title_order": 11,
+          "facultyname_primary": "Hukuk Fakültesi",
+          "subtype_primary": "Araştırma Görevlisi",
+          "wostopic": [
+            {
+              "Id": 70,
+              "Name": {
+                "Secondary": "Social Sciences (SOC)",
+                "Current": "Social Sciences (SOC)",
+                "Primary": "Sosyal Bilimler (SOC)"
+              }
+            },
+            {
+              "Id": 720,
+              "Name": {
+                "Secondary": "SOCIAL SCIENCES, GENERAL",
+                "Current": "SOCIAL SCIENCES, GENERAL",
+                "Primary": "Sosyal Bilimler Genel"
+              }
+            },
+            {
+              "Id": 7215,
+              "Name": {
+                "Secondary": "ETHICS",
+                "Current": "ETHICS",
+                "Primary": "ETİK"
+              }
+            },
+            {
+              "Id": 7225,
+              "Name": {
+                "Secondary": "LAW",
+                "Current": "LAW",
+                "Primary": "KANUN"
+              }
+            }
+          ],
+          "networkuserid": 12001452,
+          "corporatename_secondary": "Erzincan Binali Yildirim University",
+          "subtype_secondary": "Research Assistant",
+          "enddate": null,
+          "birthplace": "Kahramanmaraş",
+          "corporatename_primary": "Erzincan Binali Yıldırım Üniversitesi",
+          "educationcountryname_primary": [
+            "Türkiye"
+          ],
+          "name": "MUHAMMET",
+          "title_secondary": "Research Assistant",
+          "fullnamewithtitle_secondary": "Res. Asst. MUHAMMET KOÇAKGÖL",
+          "begindate_month": null,
+          "programname_primary": "Hukuk Felsefesi ve Sosyolojisi Anabilim Dalı",
+          "begindate_year": null,
+          "title_primary": "Araştırma Görevlisi",
+          "begindate": null,
+          "countryname_primary": [
+            "Türkiye"
+          ],
+          "educationcountryname_secondary": [
+            "Turkey"
+          ],
+          "surname": "KOÇAKGÖL",
+          "@version": "1",
+          "fullnamewithtitle_primary": "Arş.Gör. MUHAMMET KOÇAKGÖL",
+          "enddate_month": null,
+          "departmentname_primary": "Kamu Hukuku Bölümü",
+          "departmentname_secondary": "Kamu Hukuku Bölümü",
+          "@timestamp": "2022-06-22T18:29:00.359Z",
+          "programname_secondary": "Hukuk Felsefesi ve Sosyolojisi Anabilim Dalı"
+        }
+      }
+    ]
+  },
+  "aggregations": {
+    "Ülke24": {
+      "doc_count": 1131,
+      "countryname_primary.keyword_count": {
+        "value": 12
+      },
+      "countryname_primary.keyword": {
+        "doc_count_error_upper_bound": 0,
+        "sum_other_doc_count": 7,
+        "buckets": [
+          {
+            "key": "Türkiye",
+            "doc_count": 1112
+          },
+          {
+            "key": "Kazakistan",
+            "doc_count": 3
+          },
+          {
+            "key": "Rusya",
+            "doc_count": 2
+          },
+          {
+            "key": "Afganistan",
+            "doc_count": 1
+          },
+          {
+            "key": "Bulgaristan",
+            "doc_count": 1
+          }
+        ]
+      }
+    },
+    "Btiş_Yılı_Terim17": {
+      "doc_count": 1131,
+      "enddate_year_count": {
+        "value": 0
+      },
+      "enddate_year": {
+        "doc_count_error_upper_bound": 0,
+        "sum_other_doc_count": 0,
+        "buckets": []
+      }
+    },
+    "Eğitim Aldığı Ülke36": {
+      "doc_count": 1131,
+      "educationcountryname_primary.keyword_count": {
+        "value": 26
+      },
+      "educationcountryname_primary.keyword": {
+        "doc_count_error_upper_bound": 0,
+        "sum_other_doc_count": 29,
+        "buckets": [
+          {
+            "key": "Türkiye",
+            "doc_count": 883
+          },
+          {
+            "key": "İngiltere",
+            "doc_count": 14
+          },
+          {
+            "key": "Almanya",
+            "doc_count": 11
+          },
+          {
+            "key": "Amerika Birleşik Devletleri",
+            "doc_count": 10
+          },
+          {
+            "key": "Kıbrıs (Kktc)",
+            "doc_count": 4
+          }
+        ]
+      }
+    },
+    "SDG6": {
+      "doc_count": 1131,
+      "sdgtopic.Name.Primary.keyword": {
+        "doc_count_error_upper_bound": 0,
+        "sum_other_doc_count": 0,
+        "buckets": []
+      },
+      "sdgtopic.Name.Primary.keyword_count": {
+        "value": 0
+      }
+    },
+    "Fakülte28": {
+      "doc_count": 1131,
+      "facultyname_primary.keyword_count": {
+        "value": 27
+      },
+      "facultyname_primary.keyword": {
+        "doc_count_error_upper_bound": 12,
+        "sum_other_doc_count": 415,
+        "buckets": [
+          {
+            "key": "Tıp Fakültesi",
+            "doc_count": 219
+          },
+          {
+            "key": "Eğitim Fakültesi",
+            "doc_count": 133
+          },
+          {
+            "key": "Fen-Edebiyat Fakültesi",
+            "doc_count": 103
+          },
+          {
+            "key": "Mühendislik-Mimarlık Fakültesi",
+            "doc_count": 88
+          },
+          {
+            "key": "İktisadi ve İdari Bilimler Fakültesi",
+            "doc_count": 65
+          }
+        ]
+      }
+    },
+    "Açık Erişim7": {
+      "doc_count": 1131,
+      "isopenaccess": {
+        "doc_count_error_upper_bound": 0,
+        "sum_other_doc_count": 0,
+        "buckets": []
+      },
+      "isopenaccess_count": {
+        "value": 0
+      }
+    },
+    "Yıl16": {
+      "doc_count": 0,
+      "Yıl": {
+        "buckets": [
+          {
+            "key": 1984,
+            "doc_count": 0
+          },
+          {
+            "key": 1986,
+            "doc_count": 0
+          },
+          {
+            "key": 1988,
+            "doc_count": 0
+          },
+          {
+            "key": 1990,
+            "doc_count": 0
+          },
+          {
+            "key": 1992,
+            "doc_count": 0
+          },
+          {
+            "key": 1994,
+            "doc_count": 0
+          },
+          {
+            "key": 1996,
+            "doc_count": 0
+          },
+          {
+            "key": 1998,
+            "doc_count": 0
+          },
+          {
+            "key": 2000,
+            "doc_count": 0
+          },
+          {
+            "key": 2002,
+            "doc_count": 0
+          },
+          {
+            "key": 2004,
+            "doc_count": 0
+          },
+          {
+            "key": 2006,
+            "doc_count": 0
+          },
+          {
+            "key": 2008,
+            "doc_count": 0
+          },
+          {
+            "key": 2010,
+            "doc_count": 0
+          },
+          {
+            "key": 2012,
+            "doc_count": 0
+          },
+          {
+            "key": 2014,
+            "doc_count": 0
+          },
+          {
+            "key": 2016,
+            "doc_count": 0
+          },
+          {
+            "key": 2018,
+            "doc_count": 0
+          },
+          {
+            "key": 2020,
+            "doc_count": 0
+          },
+          {
+            "key": 2022,
+            "doc_count": 0
+          }
+        ]
+      }
+    },
+    "Araştırma Alanları11": {
+      "doc_count": 1131,
+      "wostopic.Name.Primary.keyword_count": {
+        "value": 225
+      },
+      "wostopic.Name.Primary.keyword": {
+        "doc_count_error_upper_bound": 0,
+        "sum_other_doc_count": 0,
+        "buckets": [
+          {
+            "key": "Sosyal Bilimler (SOC)",
+            "doc_count": 347
+          },
+          {
+            "key": "Mühendislik, Bilişim ve Teknoloji (ENG)",
+            "doc_count": 120
+          },
+          {
+            "key": "Temel Bilimler (SCI)",
+            "doc_count": 109
+          },
+          {
+            "key": "Klinik Tıp (MED)",
+            "doc_count": 96
+          },
+          {
+            "key": "Sanat ve Beşeri Bilimler (AHCI)",
+            "doc_count": 80
+          },
+          {
+            "key": "Yaşam Bilimleri (LIFE)",
+            "doc_count": 46
+          },
+          {
+            "key": "Tarım ve Çevre Bilimleri (AGE)",
+            "doc_count": 37
+          }
+        ]
+      }
+    },
+    "Yabancı Dil34": {
+      "doc_count": 1131,
+      "languagename_primary.keyword_count": {
+        "value": 49
+      },
+      "languagename_primary.keyword": {
+        "doc_count_error_upper_bound": 5,
+        "sum_other_doc_count": 132,
+        "buckets": [
+          {
+            "key": "İngilizce (B2 Orta Üstü)",
+            "doc_count": 373
+          },
+          {
+            "key": "İngilizce (B1 Orta)",
+            "doc_count": 204
+          },
+          {
+            "key": "İngilizce (C1 İleri)",
+            "doc_count": 98
+          },
+          {
+            "key": "Arapça (B2 Orta Üstü)",
+            "doc_count": 18
+          },
+          {
+            "key": "İngilizce (C2 Ustalık)",
+            "doc_count": 13
+          }
+        ]
+      }
+    },
+    "Alt Tür5": {
+      "doc_count": 1131,
+      "subtype_primary.keyword_count": {
+        "value": 6
+      },
+      "subtype_primary.keyword": {
+        "doc_count_error_upper_bound": 0,
+        "sum_other_doc_count": 6,
+        "buckets": [
+          {
+            "key": "Dr.Öğr.Üyesi",
+            "doc_count": 335
+          },
+          {
+            "key": "Araştırma Görevlisi",
+            "doc_count": 325
+          },
+          {
+            "key": "Öğretim Görevlisi",
+            "doc_count": 243
+          },
+          {
+            "key": "Doç.Dr.",
+            "doc_count": 134
+          },
+          {
+            "key": "Prof.Dr.",
+            "doc_count": 88
+          }
+        ]
+      }
+    },
+    "Bölüm30": {
+      "doc_count": 1131,
+      "departmentname_primary.keyword_count": {
+        "value": 100
+      },
+      "departmentname_primary.keyword": {
+        "doc_count_error_upper_bound": 20,
+        "sum_other_doc_count": 815,
+        "buckets": [
+          {
+            "key": "Dahili Tıp Bilimleri Bölümü",
+            "doc_count": 98
+          },
+          {
+            "key": "Cerrahi Tıp Bilimleri Bölümü",
+            "doc_count": 90
+          },
+          {
+            "key": "Kamu Hukuku Bölümü",
+            "doc_count": 35
+          },
+          {
+            "key": "Temel Tıp Bilimleri Bölümü",
+            "doc_count": 31
+          },
+          {
+            "key": "Temel Eğitim Bölümü",
+            "doc_count": 25
+          }
+        ]
+      }
+    },
+    "Araştırma_Alanı_Terim12": {
+      "doc_count": 1131,
+      "wostopic.Name.Primary.keyword_count": {
+        "value": 225
+      },
+      "wostopic.Name.Primary.keyword": {
+        "doc_count_error_upper_bound": 0,
+        "sum_other_doc_count": 0,
+        "buckets": [
+          {
+            "key": "ACİL TIP",
+            "doc_count": 3
+          },
+          {
+            "key": "ALAN ÇALIŞMALARI",
+            "doc_count": 7
+          },
+          {
+            "key": "ALERJİ",
+            "doc_count": 3
+          },
+          {
+            "key": "ANATOMİ VE MORFOLOJİ",
+            "doc_count": 1
+          },
+          {
+            "key": "ANESTEZİYOLOJİ",
+            "doc_count": 4
+          },
+          {
+            "key": "ANTROPOLOJİ",
+            "doc_count": 2
+          },
+          {
+            "key": "ARKEOLOJİ",
+            "doc_count": 1
+          },
+          {
+            "key": "ASYA ÇALIŞMALARI",
+            "doc_count": 2
+          },
+          {
+            "key": "AİLE ÇALIŞMALARI",
+            "doc_count": 7
+          },
+          {
+            "key": "BALIKÇILIK",
+            "doc_count": 4
+          },
+          {
+            "key": "BESLENME VE DİYETETİK",
+            "doc_count": 2
+          },
+          {
+            "key": "Bilgisayar Bilimi",
+            "doc_count": 23
+          },
+          {
+            "key": "Bitki ve Hayvan Bilimleri",
+            "doc_count": 16
+          },
+          {
+            "key": "Biyoloji ve Biyokimya",
+            "doc_count": 20
+          },
+          {
+            "key": "BİLGİ BİLİMİ VE KÜTÜPHANE BİLİMİ",
+            "doc_count": 2
+          },
+          {
+            "key": "BİLGİSAYAR BİLİMİ, BİLGİ SİSTEMLERİ",
+            "doc_count": 8
+          },
+          {
+            "key": "BİLGİSAYAR BİLİMİ, DONANIM VE MİMARLIK",
+            "doc_count": 7
+          },
+          {
+            "key": "BİLGİSAYAR BİLİMİ, SİBERNETİK",
+            "doc_count": 1
+          },
+          {
+            "key": "BİLGİSAYAR BİLİMİ, TEORİ VE YÖNTEM",
+            "doc_count": 9
+          },
+          {
+            "key": "BİLGİSAYAR BİLİMİ, YAPAY ZEKA",
+            "doc_count": 18
+          },
+          {
+            "key": "BİLGİSAYAR BİLİMİ, YAZILIM MÜHENDİSLİĞİ",
+            "doc_count": 11
+          },
+          {
+            "key": "BİLGİSAYAR BİLİMİ, İNTERDİSİPLİNER UYGULAMALAR",
+            "doc_count": 8
+          },
+          {
+            "key": "BİLİM TARİHİ VE FELSEFESİ",
+            "doc_count": 17
+          },
+          {
+            "key": "BİTKİ BİLİMLERİ",
+            "doc_count": 4
+          },
+          {
+            "key": "BİYOKİMYA VE MOLEKÜLER BİYOLOJİ",
+            "doc_count": 2
+          },
+          {
+            "key": "BİYOKİMYASAL ARAŞTIRMA YÖNTEMLERİ",
+            "doc_count": 8
+          },
+          {
+            "key": "BİYOLOJİ",
+            "doc_count": 8
+          },
+          {
+            "key": "BİYOLOJİK ÇEŞİTLİLİĞİN KORUNMASI",
+            "doc_count": 3
+          },
+          {
+            "key": "BİYOTEKNOLOJİ VE UYGULAMALI MİKROBİYOLOJİ",
+            "doc_count": 4
+          },
+          {
+            "key": "CARDIAC ve CARDIOVASCULAR SİSTEMLER",
+            "doc_count": 6
+          },
+          {
+            "key": "CERRAHİ",
+            "doc_count": 6
+          },
+          {
+            "key": "COĞRAFYA",
+            "doc_count": 5
+          },
+          {
+            "key": "COĞRAFYA, FİZİKSEL",
+            "doc_count": 4
+          },
+          {
+            "key": "CRIMINOLOGY & PENOLOGY",
+            "doc_count": 1
+          },
+          {
+            "key": "DEMOGRAF",
+            "doc_count": 6
+          },
+          {
+            "key": "DENİZ VE TATLISU BİYOLOJİSİ",
+            "doc_count": 2
+          },
+          {
+            "key": "DERMATOLOJİ",
+            "doc_count": 1
+          },
+          {
+            "key": "Diğer",
+            "doc_count": 31
+          },
+          {
+            "key": "Doğa Bilimleri Genel",
+            "doc_count": 9
+          },
+          {
+            "key": "DİL VE DİLBİLİM",
+            "doc_count": 11
+          },
+          {
+            "key": "DİLBİLİM",
+            "doc_count": 5
+          },
+          {
+            "key": "DİN",
+            "doc_count": 16
+          },
+          {
+            "key": "DİŞ HEKİMLİĞİ, ORAL CERRAHİ VE TIP",
+            "doc_count": 3
+          },
+          {
+            "key": "EDEBİYAT",
+            "doc_count": 13
+          },
+          {
+            "key": "EDEBİYAT KURAMI VE ELEŞTİRİ",
+            "doc_count": 4
+          },
+          {
+            "key": "EDEBİYAT İNCELEMELER",
+            "doc_count": 2
+          },
+          {
+            "key": "EDEBİYAT, AMERİKAN",
+            "doc_count": 3
+          },
+          {
+            "key": "EDEBİYAT, ROMANS",
+            "doc_count": 1
+          },
+          {
+            "key": "EDEBİYAT, İNGİLİZCE",
+            "doc_count": 6
+          },
+          {
+            "key": "EKOLOJİ",
+            "doc_count": 5
+          },
+          {
+            "key": "EKONOMİ",
+            "doc_count": 20
+          },
+          {
+            "key": "ELEKTROKİMYA",
+            "doc_count": 3
+          },
+          {
+            "key": "ENDOKRİNOLOJİ VE METABOLİZMA",
+            "doc_count": 5
+          },
+          {
+            "key": "ENDÜSTRİYEL İLİŞKİLER VE ÇALIŞMA",
+            "doc_count": 3
+          },
+          {
+            "key": "ENERJİ VE YAKITLAR",
+            "doc_count": 11
+          },
+          {
+            "key": "ENTOMOLOJİ",
+            "doc_count": 3
+          },
+          {
+            "key": "ETNİK ÇALIŞMALARI",
+            "doc_count": 4
+          },
+          {
+            "key": "ETİK",
+            "doc_count": 7
+          },
+          {
+            "key": "EVRİMSEL BİYOLOJİ",
+            "doc_count": 1
+          },
+          {
+            "key": "Ekonomi ve İş",
+            "doc_count": 64
+          },
+          {
+            "key": "EĞİTİM VE EĞİTİM ARAŞTIRMASI",
+            "doc_count": 92
+          },
+          {
+            "key": "EĞİTİM, BİLİMSEL DİSİPLİNLER",
+            "doc_count": 18
+          },
+          {
+            "key": "EĞİTİM, ÖZEL",
+            "doc_count": 8
+          },
+          {
+            "key": "FARMAKOLOJİ VE ECZACILIK",
+            "doc_count": 11
+          },
+          {
+            "key": "FELSEFE",
+            "doc_count": 4
+          },
+          {
+            "key": "FOLKLOR",
+            "doc_count": 6
+          },
+          {
+            "key": "Farmakoloji ve Toksikoloji",
+            "doc_count": 12
+          },
+          {
+            "key": "Fizik",
+            "doc_count": 22
+          },
+          {
+            "key": "FİLM, RADYO, TELEVİZYON",
+            "doc_count": 3
+          },
+          {
+            "key": "FİZYOLOJİ",
+            "doc_count": 2
+          },
+          {
+            "key": "FİZİK, MATEMATİK",
+            "doc_count": 1
+          },
+          {
+            "key": "FİZİK, NÜKLEER",
+            "doc_count": 2
+          },
+          {
+            "key": "FİZİK, PARÇACIKLAR VE ALANLAR",
+            "doc_count": 1
+          },
+          {
+            "key": "FİZİK, UYGULAMALI",
+            "doc_count": 1
+          },
+          {
+            "key": "FİZİK, YOĞUN MADDE",
+            "doc_count": 7
+          },
+          {
+            "key": "FİZİKSEL, ATOMİK, MOLEKÜLER VE KİMYASAL",
+            "doc_count": 5
+          },
+          {
+            "key": "GASTROENTEROLOJİ VE HEPATOLOJİ",
+            "doc_count": 2
+          },
+          {
+            "key": "GELİŞİMSEL BİYOLOJİ",
+            "doc_count": 1
+          },
+          {
+            "key": "GENETİK VE HAYAT",
+            "doc_count": 5
+          },
+          {
+            "key": "GERONTOLOJİ",
+            "doc_count": 1
+          },
+          {
+            "key": "GIDA BİLİMİ VE TEKNOLOJİSİ",
+            "doc_count": 12
+          },
+          {
+            "key": "HASTANE, LEISURE, SPOR VE TURİZM",
+            "doc_count": 8
+          },
+          {
+            "key": "HEMATOLOJİ",
+            "doc_count": 2
+          },
+          {
+            "key": "HEMŞİRELİK",
+            "doc_count": 15
+          },
+          {
+            "key": "HÜCRE BİYOLOJİSİ",
+            "doc_count": 2
+          },
+          {
+            "key": "JEOKİMYA VE JEOFİZİK",
+            "doc_count": 2
+          },
+          {
+            "key": "JEOLOJİ",
+            "doc_count": 1
+          },
+          {
+            "key": "KADIN HASTALIKLARI & DOĞUM",
+            "doc_count": 7
+          },
+          {
+            "key": "KADINLARIN ÇALIŞMALARI",
+            "doc_count": 4
+          },
+          {
+            "key": "KAMU YÖNETİMİ",
+            "doc_count": 10
+          },
+          {
+            "key": "KAMU, ÇEVRE VE İŞ SAĞLIĞI",
+            "doc_count": 4
+          },
+          {
+            "key": "KANUN",
+            "doc_count": 47
+          },
+          {
+            "key": "KENTSEL ÇALIŞMALAR",
+            "doc_count": 9
+          },
+          {
+            "key": "KLİNİK NEUROLOJİ",
+            "doc_count": 3
+          },
+          {
+            "key": "KRİSTALLOGRAFİ",
+            "doc_count": 1
+          },
+          {
+            "key": "KULAK BURUN BOĞAZ",
+            "doc_count": 1
+          },
+          {
+            "key": "Kimya",
+            "doc_count": 24
+          },
+          {
+            "key": "Klasikler",
+            "doc_count": 1
+          },
+          {
+            "key": "Klinik Tıp",
+            "doc_count": 75
+          },
+          {
+            "key": "Klinik Tıp (MED)",
+            "doc_count": 96
+          },
+          {
+            "key": "KÜLTÜREL ÇALIŞMALAR",
+            "doc_count": 9
+          },
+          {
+            "key": "KİMYA, ANALİTİK",
+            "doc_count": 7
+          },
+          {
+            "key": "KİMYA, FİZİKSEL",
+            "doc_count": 4
+          },
+          {
+            "key": "KİMYA, MULTİDİSİPLİNER",
+            "doc_count": 3
+          },
+          {
+            "key": "KİMYA, ORGANİK",
+            "doc_count": 7
+          },
+          {
+            "key": "KİMYA, TIP",
+            "doc_count": 10
+          },
+          {
+            "key": "KİMYA, İNORGANİK VE NÜKLEER",
+            "doc_count": 1
+          },
+          {
+            "key": "LİMNOLOJİ",
+            "doc_count": 1
+          },
+          {
+            "key": "MADEN VE MİNERAL İŞLEM",
+            "doc_count": 1
+          },
+          {
+            "key": "MALZEME BİLİMİ, BİYOMATERYAL",
+            "doc_count": 2
+          },
+          {
+            "key": "MALZEME BİLİMİ, KAPLAMALAR VE FİLMLER",
+            "doc_count": 8
+          },
+          {
+            "key": "MALZEME BİLİMİ, KARAKTERİZASYON VE TEST",
+            "doc_count": 9
+          },
+          {
+            "key": "MALZEME BİLİMİ, KOMPOZİTLER",
+            "doc_count": 3
+          },
+          {
+            "key": "MALZEME BİLİMİ, MULTIDISCIPLINARY",
+            "doc_count": 4
+          },
+          {
+            "key": "MALZEME BİLİMİ, SERAMİK",
+            "doc_count": 3
+          },
+          {
+            "key": "MALZEME BİLİMİ, TEKSTİL",
+            "doc_count": 1
+          },
+          {
+            "key": "MATEMATİK",
+            "doc_count": 12
+          },
+          {
+            "key": "MATEMATİK, UYGULAMALI",
+            "doc_count": 3
+          },
+          {
+            "key": "MEDIEVAL VE RENAISSANS ÇALIŞMALARI",
+            "doc_count": 1
+          },
+          {
+            "key": "MEKANİK",
+            "doc_count": 4
+          },
+          {
+            "key": "METEOROLOJİ VE ATMOSFER BİLİMLERİ",
+            "doc_count": 1
+          },
+          {
+            "key": "Malzeme Bilimi",
+            "doc_count": 17
+          },
+          {
+            "key": "Matematik",
+            "doc_count": 18
+          },
+          {
+            "key": "Mikrobiyoloji",
+            "doc_count": 6
+          },
+          {
+            "key": "Moleküler Biyoloji ve Genetik",
+            "doc_count": 11
+          },
+          {
+            "key": "MÜHENDİSLİK, AEROSPACE",
+            "doc_count": 4
+          },
+          {
+            "key": "MÜHENDİSLİK, BİYOMEDİKSEL",
+            "doc_count": 3
+          },
+          {
+            "key": "MÜHENDİSLİK, ELEKTRİK VE ELEKTRONİK",
+            "doc_count": 30
+          },
+          {
+            "key": "MÜHENDİSLİK, ENDÜSTRİYEL",
+            "doc_count": 4
+          },
+          {
+            "key": "MÜHENDİSLİK, JEOLOJİK",
+            "doc_count": 1
+          },
+          {
+            "key": "MÜHENDİSLİK, KİMYASAL",
+            "doc_count": 5
+          },
+          {
+            "key": "MÜHENDİSLİK, MEKANİK",
+            "doc_count": 15
+          },
+          {
+            "key": "MÜHENDİSLİK, MULTİDİSİPLİNER",
+            "doc_count": 5
+          },
+          {
+            "key": "MÜHENDİSLİK, PETROL",
+            "doc_count": 1
+          },
+          {
+            "key": "MÜHENDİSLİK, SİVİL",
+            "doc_count": 22
+          },
+          {
+            "key": "MÜHENDİSLİK, ÇEVRE",
+            "doc_count": 1
+          },
+          {
+            "key": "MÜHENDİSLİK, ÜRETİM",
+            "doc_count": 5
+          },
+          {
+            "key": "MÜZİK",
+            "doc_count": 5
+          },
+          {
+            "key": "Mühendislik",
+            "doc_count": 93
+          },
+          {
+            "key": "Mühendislik, Bilişim ve Teknoloji (ENG)",
+            "doc_count": 120
+          },
+          {
+            "key": "MİKROBİYOLOJİ",
+            "doc_count": 5
+          },
+          {
+            "key": "MİMARİ",
+            "doc_count": 6
+          },
+          {
+            "key": "NANOBİLİM VE NANOTEKNOLOJİ",
+            "doc_count": 11
+          },
+          {
+            "key": "NÜKLEAR BİLİMİ VE TEKNOLOJİSİ",
+            "doc_count": 1
+          },
+          {
+            "key": "NÜKLEER BİLİMİ VE TEKNOLOJİSİ",
+            "doc_count": 1
+          },
+          {
+            "key": "OFTALMOLOJİ",
+            "doc_count": 3
+          },
+          {
+            "key": "OPERASYON ARAŞTIRMA VE YÖNETİM BİLİMİ",
+            "doc_count": 8
+          },
+          {
+            "key": "ORTOPEDİ",
+            "doc_count": 6
+          },
+          {
+            "key": "OTOMASYON & KONTROL SİSTEMLERİ",
+            "doc_count": 4
+          },
+          {
+            "key": "PARAZİTOLOJİ",
+            "doc_count": 2
+          },
+          {
+            "key": "PATOLOJİ",
+            "doc_count": 1
+          },
+          {
+            "key": "PEDİATRİ",
+            "doc_count": 1
+          },
+          {
+            "key": "POLİTİKA BİLİMİ",
+            "doc_count": 14
+          },
+          {
+            "key": "PSİKOLOJİ",
+            "doc_count": 2
+          },
+          {
+            "key": "PSİKOLOJİ, EĞİTİM",
+            "doc_count": 2
+          },
+          {
+            "key": "PSİKOLOJİ, KLİNİK",
+            "doc_count": 1
+          },
+          {
+            "key": "PSİKOLOJİ, MULTİDİSİPLİNER",
+            "doc_count": 1
+          },
+          {
+            "key": "PSİKOLOJİ, SOSYAL",
+            "doc_count": 2
+          },
+          {
+            "key": "PSİKİYATRİ",
+            "doc_count": 3
+          },
+          {
+            "key": "Psikiyatri",
+            "doc_count": 2
+          },
+          {
+            "key": "Psikoloji",
+            "doc_count": 4
+          },
+          {
+            "key": "RADYOLOJİ, NÜKLEER TIP ve MEDİKAL GÖRÜNTÜLEME",
+            "doc_count": 2
+          },
+          {
+            "key": "REHABİLİTASYON",
+            "doc_count": 2
+          },
+          {
+            "key": "ROBOT",
+            "doc_count": 6
+          },
+          {
+            "key": "ROMATOLOJİ",
+            "doc_count": 1
+          },
+          {
+            "key": "SANAT",
+            "doc_count": 13
+          },
+          {
+            "key": "SAĞLIK BAKIM BİLİMLERİ VE HİZMETLERİ",
+            "doc_count": 3
+          },
+          {
+            "key": "SAĞLIK POLİTİKASI VE HİZMETLERİ",
+            "doc_count": 5
+          },
+          {
+            "key": "SOLUNUM SİSTEMİ",
+            "doc_count": 3
+          },
+          {
+            "key": "SOSYAL BİLİMLER TARİHİ",
+            "doc_count": 3
+          },
+          {
+            "key": "SOSYAL BİLİMLER, BİYOMEDİKSEL",
+            "doc_count": 1
+          },
+          {
+            "key": "SOSYAL BİLİMLER, MATEMATİK YÖNTEMLER",
+            "doc_count": 2
+          },
+          {
+            "key": "SOSYAL BİLİMLER, İNTERDİSİPLİNER",
+            "doc_count": 15
+          },
+          {
+            "key": "SOSYAL SORUNLAR",
+            "doc_count": 18
+          },
+          {
+            "key": "SOSYAL İŞ",
+            "doc_count": 5
+          },
+          {
+            "key": "SOSYOLOJİ",
+            "doc_count": 18
+          },
+          {
+            "key": "SPEKTROSKOPİ",
+            "doc_count": 3
+          },
+          {
+            "key": "SPOR BİLİMLERİ",
+            "doc_count": 18
+          },
+          {
+            "key": "SU KAYNAKLARI",
+            "doc_count": 2
+          },
+          {
+            "key": "Sanat ve Beşeri Bilimler",
+            "doc_count": 69
+          },
+          {
+            "key": "Sanat ve Beşeri Bilimler (AHCI)",
+            "doc_count": 80
+          },
+          {
+            "key": "Sosyal Bilimler (SOC)",
+            "doc_count": 347
+          },
+          {
+            "key": "Sosyal Bilimler Genel",
+            "doc_count": 252
+          },
+          {
+            "key": "TARIM EKONOMİSİ VE POLİTİKASI",
+            "doc_count": 4
+          },
+          {
+            "key": "TARIM MÜHENDİSLİĞİ",
+            "doc_count": 1
+          },
+          {
+            "key": "TARIM, MULTİDİSİPLİNLER",
+            "doc_count": 1
+          },
+          {
+            "key": "TARİHÇE",
+            "doc_count": 8
+          },
+          {
+            "key": "TELEKOMÜNİKASYON",
+            "doc_count": 3
+          },
+          {
+            "key": "TERMODİNAMİK",
+            "doc_count": 4
+          },
+          {
+            "key": "TIBBİ BİLİŞİM",
+            "doc_count": 1
+          },
+          {
+            "key": "TIBBİ ETİK",
+            "doc_count": 1
+          },
+          {
+            "key": "TIBBİ LABORATUVAR TEKNOLOJİSİ",
+            "doc_count": 4
+          },
+          {
+            "key": "TIP, ARAŞTIRMA VE DENEYSEL",
+            "doc_count": 11
+          },
+          {
+            "key": "TIP, GENEL & İÇECEK",
+            "doc_count": 2
+          },
+          {
+            "key": "TOKSİKOLOJİ",
+            "doc_count": 4
+          },
+          {
+            "key": "TOPRAK BİLİMİ",
+            "doc_count": 1
+          },
+          {
+            "key": "TRANSPLANTASYON",
+            "doc_count": 1
+          },
+          {
+            "key": "Tarım Bilimleri",
+            "doc_count": 15
+          },
+          {
+            "key": "Tarım ve Çevre Bilimleri (AGE)",
+            "doc_count": 37
+          },
+          {
+            "key": "Temel Bilimler (SCI)",
+            "doc_count": 109
+          },
+          {
+            "key": "TİYATRO",
+            "doc_count": 2
+          },
+          {
+            "key": "ULAŞIM",
+            "doc_count": 8
+          },
+          {
+            "key": "ULAŞIM BİLİMİ VE TEKNOLOJİSİ",
+            "doc_count": 3
+          },
+          {
+            "key": "ULUSLARARASI İLİŞKİLER",
+            "doc_count": 7
+          },
+          {
+            "key": "UZAKTAN ALGILAMA",
+            "doc_count": 1
+          },
+          {
+            "key": "VETERİNERLİK BİLİMLERİ",
+            "doc_count": 3
+          },
+          {
+            "key": "YER BİLİMİ, MULTİDİSİPLİNER",
+            "doc_count": 3
+          },
+          {
+            "key": "YOĞUN BAKIM",
+            "doc_count": 1
+          },
+          {
+            "key": "Yaşam Bilimleri (LIFE)",
+            "doc_count": 46
+          },
+          {
+            "key": "Yerbilimleri",
+            "doc_count": 10
+          },
+          {
+            "key": "YÖNETİM",
+            "doc_count": 25
+          },
+          {
+            "key": "ZOOLOJİ",
+            "doc_count": 7
+          },
+          {
+            "key": "ÇEVRE BİLİMLERİ",
+            "doc_count": 8
+          },
+          {
+            "key": "ÇEVRE ÇALIŞMALARI",
+            "doc_count": 3
+          },
+          {
+            "key": "ÇOK DİSİPLİNLİ BİLİMLER",
+            "doc_count": 8
+          },
+          {
+            "key": "Çevre / Ekoloji",
+            "doc_count": 12
+          },
+          {
+            "key": "ÜREME BİYOLOJİSİ",
+            "doc_count": 1
+          },
+          {
+            "key": "ÜROLOJİ VE NEFROLOJİ",
+            "doc_count": 5
+          },
+          {
+            "key": "İLETİŞİM",
+            "doc_count": 9
+          },
+          {
+            "key": "İNSANLAR, MULTİDİSİPLİNER",
+            "doc_count": 2
+          },
+          {
+            "key": "İNŞAAT VE YAPI TEKNOLOJİSİ",
+            "doc_count": 8
+          },
+          {
+            "key": "İSTATİSTİK & OLASILIK",
+            "doc_count": 2
+          },
+          {
+            "key": "İŞ",
+            "doc_count": 14
+          },
+          {
+            "key": "İŞ FİNANSI",
+            "doc_count": 22
+          },
+          {
+            "key": "ŞİİR",
+            "doc_count": 4
+          }
+        ]
+      }
+    },
+    "TR Dizin20": {
+      "doc_count": 1131,
+      "isindexedonulakbim": {
+        "doc_count_error_upper_bound": 0,
+        "sum_other_doc_count": 0,
+        "buckets": []
+      },
+      "isindexedonulakbim_count": {
+        "value": 0
+      }
+    },
+    "Araştırma_Alanı_Sayı13": {
+      "doc_count": 1131,
+      "wostopic.Name.Primary.keyword_count": {
+        "value": 225
+      },
+      "wostopic.Name.Primary.keyword": {
+        "doc_count_error_upper_bound": 0,
+        "sum_other_doc_count": 0,
+        "buckets": [
+          {
+            "key": "Sosyal Bilimler (SOC)",
+            "doc_count": 347
+          },
+          {
+            "key": "Sosyal Bilimler Genel",
+            "doc_count": 252
+          },
+          {
+            "key": "Mühendislik, Bilişim ve Teknoloji (ENG)",
+            "doc_count": 120
+          },
+          {
+            "key": "Temel Bilimler (SCI)",
+            "doc_count": 109
+          },
+          {
+            "key": "Klinik Tıp (MED)",
+            "doc_count": 96
+          },
+          {
+            "key": "Mühendislik",
+            "doc_count": 93
+          },
+          {
+            "key": "EĞİTİM VE EĞİTİM ARAŞTIRMASI",
+            "doc_count": 92
+          },
+          {
+            "key": "Sanat ve Beşeri Bilimler (AHCI)",
+            "doc_count": 80
+          },
+          {
+            "key": "Klinik Tıp",
+            "doc_count": 75
+          },
+          {
+            "key": "Sanat ve Beşeri Bilimler",
+            "doc_count": 69
+          },
+          {
+            "key": "Ekonomi ve İş",
+            "doc_count": 64
+          },
+          {
+            "key": "KANUN",
+            "doc_count": 47
+          },
+          {
+            "key": "Yaşam Bilimleri (LIFE)",
+            "doc_count": 46
+          },
+          {
+            "key": "Tarım ve Çevre Bilimleri (AGE)",
+            "doc_count": 37
+          },
+          {
+            "key": "Diğer",
+            "doc_count": 31
+          },
+          {
+            "key": "MÜHENDİSLİK, ELEKTRİK VE ELEKTRONİK",
+            "doc_count": 30
+          },
+          {
+            "key": "YÖNETİM",
+            "doc_count": 25
+          },
+          {
+            "key": "Kimya",
+            "doc_count": 24
+          },
+          {
+            "key": "Bilgisayar Bilimi",
+            "doc_count": 23
+          },
+          {
+            "key": "Fizik",
+            "doc_count": 22
+          },
+          {
+            "key": "MÜHENDİSLİK, SİVİL",
+            "doc_count": 22
+          },
+          {
+            "key": "İŞ FİNANSI",
+            "doc_count": 22
+          },
+          {
+            "key": "Biyoloji ve Biyokimya",
+            "doc_count": 20
+          },
+          {
+            "key": "EKONOMİ",
+            "doc_count": 20
+          },
+          {
+            "key": "BİLGİSAYAR BİLİMİ, YAPAY ZEKA",
+            "doc_count": 18
+          },
+          {
+            "key": "EĞİTİM, BİLİMSEL DİSİPLİNLER",
+            "doc_count": 18
+          },
+          {
+            "key": "Matematik",
+            "doc_count": 18
+          },
+          {
+            "key": "SOSYAL SORUNLAR",
+            "doc_count": 18
+          },
+          {
+            "key": "SOSYOLOJİ",
+            "doc_count": 18
+          },
+          {
+            "key": "SPOR BİLİMLERİ",
+            "doc_count": 18
+          },
+          {
+            "key": "BİLİM TARİHİ VE FELSEFESİ",
+            "doc_count": 17
+          },
+          {
+            "key": "Malzeme Bilimi",
+            "doc_count": 17
+          },
+          {
+            "key": "Bitki ve Hayvan Bilimleri",
+            "doc_count": 16
+          },
+          {
+            "key": "DİN",
+            "doc_count": 16
+          },
+          {
+            "key": "HEMŞİRELİK",
+            "doc_count": 15
+          },
+          {
+            "key": "MÜHENDİSLİK, MEKANİK",
+            "doc_count": 15
+          },
+          {
+            "key": "SOSYAL BİLİMLER, İNTERDİSİPLİNER",
+            "doc_count": 15
+          },
+          {
+            "key": "Tarım Bilimleri",
+            "doc_count": 15
+          },
+          {
+            "key": "POLİTİKA BİLİMİ",
+            "doc_count": 14
+          },
+          {
+            "key": "İŞ",
+            "doc_count": 14
+          },
+          {
+            "key": "EDEBİYAT",
+            "doc_count": 13
+          },
+          {
+            "key": "SANAT",
+            "doc_count": 13
+          },
+          {
+            "key": "Farmakoloji ve Toksikoloji",
+            "doc_count": 12
+          },
+          {
+            "key": "GIDA BİLİMİ VE TEKNOLOJİSİ",
+            "doc_count": 12
+          },
+          {
+            "key": "MATEMATİK",
+            "doc_count": 12
+          },
+          {
+            "key": "Çevre / Ekoloji",
+            "doc_count": 12
+          },
+          {
+            "key": "BİLGİSAYAR BİLİMİ, YAZILIM MÜHENDİSLİĞİ",
+            "doc_count": 11
+          },
+          {
+            "key": "DİL VE DİLBİLİM",
+            "doc_count": 11
+          },
+          {
+            "key": "ENERJİ VE YAKITLAR",
+            "doc_count": 11
+          },
+          {
+            "key": "FARMAKOLOJİ VE ECZACILIK",
+            "doc_count": 11
+          },
+          {
+            "key": "Moleküler Biyoloji ve Genetik",
+            "doc_count": 11
+          },
+          {
+            "key": "NANOBİLİM VE NANOTEKNOLOJİ",
+            "doc_count": 11
+          },
+          {
+            "key": "TIP, ARAŞTIRMA VE DENEYSEL",
+            "doc_count": 11
+          },
+          {
+            "key": "KAMU YÖNETİMİ",
+            "doc_count": 10
+          },
+          {
+            "key": "KİMYA, TIP",
+            "doc_count": 10
+          },
+          {
+            "key": "Yerbilimleri",
+            "doc_count": 10
+          },
+          {
+            "key": "BİLGİSAYAR BİLİMİ, TEORİ VE YÖNTEM",
+            "doc_count": 9
+          },
+          {
+            "key": "Doğa Bilimleri Genel",
+            "doc_count": 9
+          },
+          {
+            "key": "KENTSEL ÇALIŞMALAR",
+            "doc_count": 9
+          },
+          {
+            "key": "KÜLTÜREL ÇALIŞMALAR",
+            "doc_count": 9
+          },
+          {
+            "key": "MALZEME BİLİMİ, KARAKTERİZASYON VE TEST",
+            "doc_count": 9
+          },
+          {
+            "key": "İLETİŞİM",
+            "doc_count": 9
+          },
+          {
+            "key": "BİLGİSAYAR BİLİMİ, BİLGİ SİSTEMLERİ",
+            "doc_count": 8
+          },
+          {
+            "key": "BİLGİSAYAR BİLİMİ, İNTERDİSİPLİNER UYGULAMALAR",
+            "doc_count": 8
+          },
+          {
+            "key": "BİYOKİMYASAL ARAŞTIRMA YÖNTEMLERİ",
+            "doc_count": 8
+          },
+          {
+            "key": "BİYOLOJİ",
+            "doc_count": 8
+          },
+          {
+            "key": "EĞİTİM, ÖZEL",
+            "doc_count": 8
+          },
+          {
+            "key": "HASTANE, LEISURE, SPOR VE TURİZM",
+            "doc_count": 8
+          },
+          {
+            "key": "MALZEME BİLİMİ, KAPLAMALAR VE FİLMLER",
+            "doc_count": 8
+          },
+          {
+            "key": "OPERASYON ARAŞTIRMA VE YÖNETİM BİLİMİ",
+            "doc_count": 8
+          },
+          {
+            "key": "TARİHÇE",
+            "doc_count": 8
+          },
+          {
+            "key": "ULAŞIM",
+            "doc_count": 8
+          },
+          {
+            "key": "ÇEVRE BİLİMLERİ",
+            "doc_count": 8
+          },
+          {
+            "key": "ÇOK DİSİPLİNLİ BİLİMLER",
+            "doc_count": 8
+          },
+          {
+            "key": "İNŞAAT VE YAPI TEKNOLOJİSİ",
+            "doc_count": 8
+          },
+          {
+            "key": "ALAN ÇALIŞMALARI",
+            "doc_count": 7
+          },
+          {
+            "key": "AİLE ÇALIŞMALARI",
+            "doc_count": 7
+          },
+          {
+            "key": "BİLGİSAYAR BİLİMİ, DONANIM VE MİMARLIK",
+            "doc_count": 7
+          },
+          {
+            "key": "ETİK",
+            "doc_count": 7
+          },
+          {
+            "key": "FİZİK, YOĞUN MADDE",
+            "doc_count": 7
+          },
+          {
+            "key": "KADIN HASTALIKLARI & DOĞUM",
+            "doc_count": 7
+          },
+          {
+            "key": "KİMYA, ANALİTİK",
+            "doc_count": 7
+          },
+          {
+            "key": "KİMYA, ORGANİK",
+            "doc_count": 7
+          },
+          {
+            "key": "ULUSLARARASI İLİŞKİLER",
+            "doc_count": 7
+          },
+          {
+            "key": "ZOOLOJİ",
+            "doc_count": 7
+          },
+          {
+            "key": "CARDIAC ve CARDIOVASCULAR SİSTEMLER",
+            "doc_count": 6
+          },
+          {
+            "key": "CERRAHİ",
+            "doc_count": 6
+          },
+          {
+            "key": "DEMOGRAF",
+            "doc_count": 6
+          },
+          {
+            "key": "EDEBİYAT, İNGİLİZCE",
+            "doc_count": 6
+          },
+          {
+            "key": "FOLKLOR",
+            "doc_count": 6
+          },
+          {
+            "key": "Mikrobiyoloji",
+            "doc_count": 6
+          },
+          {
+            "key": "MİMARİ",
+            "doc_count": 6
+          },
+          {
+            "key": "ORTOPEDİ",
+            "doc_count": 6
+          },
+          {
+            "key": "ROBOT",
+            "doc_count": 6
+          },
+          {
+            "key": "COĞRAFYA",
+            "doc_count": 5
+          },
+          {
+            "key": "DİLBİLİM",
+            "doc_count": 5
+          },
+          {
+            "key": "EKOLOJİ",
+            "doc_count": 5
+          },
+          {
+            "key": "ENDOKRİNOLOJİ VE METABOLİZMA",
+            "doc_count": 5
+          },
+          {
+            "key": "FİZİKSEL, ATOMİK, MOLEKÜLER VE KİMYASAL",
+            "doc_count": 5
+          },
+          {
+            "key": "GENETİK VE HAYAT",
+            "doc_count": 5
+          },
+          {
+            "key": "MÜHENDİSLİK, KİMYASAL",
+            "doc_count": 5
+          },
+          {
+            "key": "MÜHENDİSLİK, MULTİDİSİPLİNER",
+            "doc_count": 5
+          },
+          {
+            "key": "MÜHENDİSLİK, ÜRETİM",
+            "doc_count": 5
+          },
+          {
+            "key": "MÜZİK",
+            "doc_count": 5
+          },
+          {
+            "key": "MİKROBİYOLOJİ",
+            "doc_count": 5
+          },
+          {
+            "key": "SAĞLIK POLİTİKASI VE HİZMETLERİ",
+            "doc_count": 5
+          },
+          {
+            "key": "SOSYAL İŞ",
+            "doc_count": 5
+          },
+          {
+            "key": "ÜROLOJİ VE NEFROLOJİ",
+            "doc_count": 5
+          },
+          {
+            "key": "ANESTEZİYOLOJİ",
+            "doc_count": 4
+          },
+          {
+            "key": "BALIKÇILIK",
+            "doc_count": 4
+          },
+          {
+            "key": "BİTKİ BİLİMLERİ",
+            "doc_count": 4
+          },
+          {
+            "key": "BİYOTEKNOLOJİ VE UYGULAMALI MİKROBİYOLOJİ",
+            "doc_count": 4
+          },
+          {
+            "key": "COĞRAFYA, FİZİKSEL",
+            "doc_count": 4
+          },
+          {
+            "key": "EDEBİYAT KURAMI VE ELEŞTİRİ",
+            "doc_count": 4
+          },
+          {
+            "key": "ETNİK ÇALIŞMALARI",
+            "doc_count": 4
+          },
+          {
+            "key": "FELSEFE",
+            "doc_count": 4
+          },
+          {
+            "key": "KADINLARIN ÇALIŞMALARI",
+            "doc_count": 4
+          },
+          {
+            "key": "KAMU, ÇEVRE VE İŞ SAĞLIĞI",
+            "doc_count": 4
+          },
+          {
+            "key": "KİMYA, FİZİKSEL",
+            "doc_count": 4
+          },
+          {
+            "key": "MALZEME BİLİMİ, MULTIDISCIPLINARY",
+            "doc_count": 4
+          },
+          {
+            "key": "MEKANİK",
+            "doc_count": 4
+          },
+          {
+            "key": "MÜHENDİSLİK, AEROSPACE",
+            "doc_count": 4
+          },
+          {
+            "key": "MÜHENDİSLİK, ENDÜSTRİYEL",
+            "doc_count": 4
+          },
+          {
+            "key": "OTOMASYON & KONTROL SİSTEMLERİ",
+            "doc_count": 4
+          },
+          {
+            "key": "Psikoloji",
+            "doc_count": 4
+          },
+          {
+            "key": "TARIM EKONOMİSİ VE POLİTİKASI",
+            "doc_count": 4
+          },
+          {
+            "key": "TERMODİNAMİK",
+            "doc_count": 4
+          },
+          {
+            "key": "TIBBİ LABORATUVAR TEKNOLOJİSİ",
+            "doc_count": 4
+          },
+          {
+            "key": "TOKSİKOLOJİ",
+            "doc_count": 4
+          },
+          {
+            "key": "ŞİİR",
+            "doc_count": 4
+          },
+          {
+            "key": "ACİL TIP",
+            "doc_count": 3
+          },
+          {
+            "key": "ALERJİ",
+            "doc_count": 3
+          },
+          {
+            "key": "BİYOLOJİK ÇEŞİTLİLİĞİN KORUNMASI",
+            "doc_count": 3
+          },
+          {
+            "key": "DİŞ HEKİMLİĞİ, ORAL CERRAHİ VE TIP",
+            "doc_count": 3
+          },
+          {
+            "key": "EDEBİYAT, AMERİKAN",
+            "doc_count": 3
+          },
+          {
+            "key": "ELEKTROKİMYA",
+            "doc_count": 3
+          },
+          {
+            "key": "ENDÜSTRİYEL İLİŞKİLER VE ÇALIŞMA",
+            "doc_count": 3
+          },
+          {
+            "key": "ENTOMOLOJİ",
+            "doc_count": 3
+          },
+          {
+            "key": "FİLM, RADYO, TELEVİZYON",
+            "doc_count": 3
+          },
+          {
+            "key": "KLİNİK NEUROLOJİ",
+            "doc_count": 3
+          },
+          {
+            "key": "KİMYA, MULTİDİSİPLİNER",
+            "doc_count": 3
+          },
+          {
+            "key": "MALZEME BİLİMİ, KOMPOZİTLER",
+            "doc_count": 3
+          },
+          {
+            "key": "MALZEME BİLİMİ, SERAMİK",
+            "doc_count": 3
+          },
+          {
+            "key": "MATEMATİK, UYGULAMALI",
+            "doc_count": 3
+          },
+          {
+            "key": "MÜHENDİSLİK, BİYOMEDİKSEL",
+            "doc_count": 3
+          },
+          {
+            "key": "OFTALMOLOJİ",
+            "doc_count": 3
+          },
+          {
+            "key": "PSİKİYATRİ",
+            "doc_count": 3
+          },
+          {
+            "key": "SAĞLIK BAKIM BİLİMLERİ VE HİZMETLERİ",
+            "doc_count": 3
+          },
+          {
+            "key": "SOLUNUM SİSTEMİ",
+            "doc_count": 3
+          },
+          {
+            "key": "SOSYAL BİLİMLER TARİHİ",
+            "doc_count": 3
+          },
+          {
+            "key": "SPEKTROSKOPİ",
+            "doc_count": 3
+          },
+          {
+            "key": "TELEKOMÜNİKASYON",
+            "doc_count": 3
+          },
+          {
+            "key": "ULAŞIM BİLİMİ VE TEKNOLOJİSİ",
+            "doc_count": 3
+          },
+          {
+            "key": "VETERİNERLİK BİLİMLERİ",
+            "doc_count": 3
+          },
+          {
+            "key": "YER BİLİMİ, MULTİDİSİPLİNER",
+            "doc_count": 3
+          },
+          {
+            "key": "ÇEVRE ÇALIŞMALARI",
+            "doc_count": 3
+          },
+          {
+            "key": "ANTROPOLOJİ",
+            "doc_count": 2
+          },
+          {
+            "key": "ASYA ÇALIŞMALARI",
+            "doc_count": 2
+          },
+          {
+            "key": "BESLENME VE DİYETETİK",
+            "doc_count": 2
+          },
+          {
+            "key": "BİLGİ BİLİMİ VE KÜTÜPHANE BİLİMİ",
+            "doc_count": 2
+          },
+          {
+            "key": "BİYOKİMYA VE MOLEKÜLER BİYOLOJİ",
+            "doc_count": 2
+          },
+          {
+            "key": "DENİZ VE TATLISU BİYOLOJİSİ",
+            "doc_count": 2
+          },
+          {
+            "key": "EDEBİYAT İNCELEMELER",
+            "doc_count": 2
+          },
+          {
+            "key": "FİZYOLOJİ",
+            "doc_count": 2
+          },
+          {
+            "key": "FİZİK, NÜKLEER",
+            "doc_count": 2
+          },
+          {
+            "key": "GASTROENTEROLOJİ VE HEPATOLOJİ",
+            "doc_count": 2
+          },
+          {
+            "key": "HEMATOLOJİ",
+            "doc_count": 2
+          },
+          {
+            "key": "HÜCRE BİYOLOJİSİ",
+            "doc_count": 2
+          },
+          {
+            "key": "JEOKİMYA VE JEOFİZİK",
+            "doc_count": 2
+          },
+          {
+            "key": "MALZEME BİLİMİ, BİYOMATERYAL",
+            "doc_count": 2
+          },
+          {
+            "key": "PARAZİTOLOJİ",
+            "doc_count": 2
+          },
+          {
+            "key": "PSİKOLOJİ",
+            "doc_count": 2
+          },
+          {
+            "key": "PSİKOLOJİ, EĞİTİM",
+            "doc_count": 2
+          },
+          {
+            "key": "PSİKOLOJİ, SOSYAL",
+            "doc_count": 2
+          },
+          {
+            "key": "Psikiyatri",
+            "doc_count": 2
+          },
+          {
+            "key": "RADYOLOJİ, NÜKLEER TIP ve MEDİKAL GÖRÜNTÜLEME",
+            "doc_count": 2
+          },
+          {
+            "key": "REHABİLİTASYON",
+            "doc_count": 2
+          },
+          {
+            "key": "SOSYAL BİLİMLER, MATEMATİK YÖNTEMLER",
+            "doc_count": 2
+          },
+          {
+            "key": "SU KAYNAKLARI",
+            "doc_count": 2
+          },
+          {
+            "key": "TIP, GENEL & İÇECEK",
+            "doc_count": 2
+          },
+          {
+            "key": "TİYATRO",
+            "doc_count": 2
+          },
+          {
+            "key": "İNSANLAR, MULTİDİSİPLİNER",
+            "doc_count": 2
+          },
+          {
+            "key": "İSTATİSTİK & OLASILIK",
+            "doc_count": 2
+          },
+          {
+            "key": "ANATOMİ VE MORFOLOJİ",
+            "doc_count": 1
+          },
+          {
+            "key": "ARKEOLOJİ",
+            "doc_count": 1
+          },
+          {
+            "key": "BİLGİSAYAR BİLİMİ, SİBERNETİK",
+            "doc_count": 1
+          },
+          {
+            "key": "CRIMINOLOGY & PENOLOGY",
+            "doc_count": 1
+          },
+          {
+            "key": "DERMATOLOJİ",
+            "doc_count": 1
+          },
+          {
+            "key": "EDEBİYAT, ROMANS",
+            "doc_count": 1
+          },
+          {
+            "key": "EVRİMSEL BİYOLOJİ",
+            "doc_count": 1
+          },
+          {
+            "key": "FİZİK, MATEMATİK",
+            "doc_count": 1
+          },
+          {
+            "key": "FİZİK, PARÇACIKLAR VE ALANLAR",
+            "doc_count": 1
+          },
+          {
+            "key": "FİZİK, UYGULAMALI",
+            "doc_count": 1
+          },
+          {
+            "key": "GELİŞİMSEL BİYOLOJİ",
+            "doc_count": 1
+          },
+          {
+            "key": "GERONTOLOJİ",
+            "doc_count": 1
+          },
+          {
+            "key": "JEOLOJİ",
+            "doc_count": 1
+          },
+          {
+            "key": "KRİSTALLOGRAFİ",
+            "doc_count": 1
+          },
+          {
+            "key": "KULAK BURUN BOĞAZ",
+            "doc_count": 1
+          },
+          {
+            "key": "Klasikler",
+            "doc_count": 1
+          },
+          {
+            "key": "KİMYA, İNORGANİK VE NÜKLEER",
+            "doc_count": 1
+          },
+          {
+            "key": "LİMNOLOJİ",
+            "doc_count": 1
+          },
+          {
+            "key": "MADEN VE MİNERAL İŞLEM",
+            "doc_count": 1
+          },
+          {
+            "key": "MALZEME BİLİMİ, TEKSTİL",
+            "doc_count": 1
+          },
+          {
+            "key": "MEDIEVAL VE RENAISSANS ÇALIŞMALARI",
+            "doc_count": 1
+          },
+          {
+            "key": "METEOROLOJİ VE ATMOSFER BİLİMLERİ",
+            "doc_count": 1
+          },
+          {
+            "key": "MÜHENDİSLİK, JEOLOJİK",
+            "doc_count": 1
+          },
+          {
+            "key": "MÜHENDİSLİK, PETROL",
+            "doc_count": 1
+          },
+          {
+            "key": "MÜHENDİSLİK, ÇEVRE",
+            "doc_count": 1
+          },
+          {
+            "key": "NÜKLEAR BİLİMİ VE TEKNOLOJİSİ",
+            "doc_count": 1
+          },
+          {
+            "key": "NÜKLEER BİLİMİ VE TEKNOLOJİSİ",
+            "doc_count": 1
+          },
+          {
+            "key": "PATOLOJİ",
+            "doc_count": 1
+          },
+          {
+            "key": "PEDİATRİ",
+            "doc_count": 1
+          },
+          {
+            "key": "PSİKOLOJİ, KLİNİK",
+            "doc_count": 1
+          },
+          {
+            "key": "PSİKOLOJİ, MULTİDİSİPLİNER",
+            "doc_count": 1
+          },
+          {
+            "key": "ROMATOLOJİ",
+            "doc_count": 1
+          },
+          {
+            "key": "SOSYAL BİLİMLER, BİYOMEDİKSEL",
+            "doc_count": 1
+          },
+          {
+            "key": "TARIM MÜHENDİSLİĞİ",
+            "doc_count": 1
+          },
+          {
+            "key": "TARIM, MULTİDİSİPLİNLER",
+            "doc_count": 1
+          },
+          {
+            "key": "TIBBİ BİLİŞİM",
+            "doc_count": 1
+          },
+          {
+            "key": "TIBBİ ETİK",
+            "doc_count": 1
+          },
+          {
+            "key": "TOPRAK BİLİMİ",
+            "doc_count": 1
+          },
+          {
+            "key": "TRANSPLANTASYON",
+            "doc_count": 1
+          },
+          {
+            "key": "UZAKTAN ALGILAMA",
+            "doc_count": 1
+          },
+          {
+            "key": "YOĞUN BAKIM",
+            "doc_count": 1
+          },
+          {
+            "key": "ÜREME BİYOLOJİSİ",
+            "doc_count": 1
+          }
+        ]
+      }
+    },
+    "ISI İndeksli8": {
+      "doc_count": 1131,
+      "isisiindexed": {
+        "doc_count_error_upper_bound": 0,
+        "sum_other_doc_count": 0,
+        "buckets": []
+      },
+      "isisiindexed_count": {
+        "value": 0
+      }
+    },
+    "Bitiş_Yılı_Sayı18": {
+      "doc_count": 1131,
+      "enddate_year_count": {
+        "value": 0
+      },
+      "enddate_year": {
+        "doc_count_error_upper_bound": 0,
+        "sum_other_doc_count": 0,
+        "buckets": []
+      }
+    },
+    "Kurum26": {
+      "doc_count": 1131,
+      "corporatename_primary.keyword_count": {
+        "value": 1
+      },
+      "corporatename_primary.keyword": {
+        "doc_count_error_upper_bound": 0,
+        "sum_other_doc_count": 0,
+        "buckets": [
+          {
+            "key": "Erzincan Binali Yıldırım Üniversitesi",
+            "doc_count": 1131
+          }
+        ]
+      }
+    },
+    "Proje Durumu9": {
+      "doc_count": 1131,
+      "ProjectState.primary.keyword_count": {
+        "value": 0
+      },
+      "ProjectState.primary.keyword": {
+        "doc_count_error_upper_bound": 0,
+        "sum_other_doc_count": 0,
+        "buckets": []
+      }
+    },
+    "Bulunan Kayıt Türleri3": {
+      "doc_count": 55889,
+      "_type_count": {
+        "value": 30
+      },
+      "_type": {
+        "doc_count_error_upper_bound": 309,
+        "sum_other_doc_count": 15560,
+        "buckets": [
+          {
+            "key": "Yayınlar",
+            "doc_count": 21646
+          },
+          {
+            "key": "Verdiği Dersler",
+            "doc_count": 10036
+          },
+          {
+            "key": "Eğitim Bilgileri",
+            "doc_count": 3037
+          },
+          {
+            "key": "Bilimsel Hakemlikler",
+            "doc_count": 2809
+          },
+          {
+            "key": "Kongre ve Sempozyum Katılımları",
+            "doc_count": 2801
+          }
+        ]
+      }
+    },
+    "Bitiş Yılı19": {
+      "doc_count": 0,
+      "Bitiş Yılı": {
+        "buckets": [
+          {
+            "key": 1984,
+            "doc_count": 0
+          },
+          {
+            "key": 1986,
+            "doc_count": 0
+          },
+          {
+            "key": 1988,
+            "doc_count": 0
+          },
+          {
+            "key": 1990,
+            "doc_count": 0
+          },
+          {
+            "key": 1992,
+            "doc_count": 0
+          },
+          {
+            "key": 1994,
+            "doc_count": 0
+          },
+          {
+            "key": 1996,
+            "doc_count": 0
+          },
+          {
+            "key": 1998,
+            "doc_count": 0
+          },
+          {
+            "key": 2000,
+            "doc_count": 0
+          },
+          {
+            "key": 2002,
+            "doc_count": 0
+          },
+          {
+            "key": 2004,
+            "doc_count": 0
+          },
+          {
+            "key": 2006,
+            "doc_count": 0
+          },
+          {
+            "key": 2008,
+            "doc_count": 0
+          },
+          {
+            "key": 2010,
+            "doc_count": 0
+          },
+          {
+            "key": 2012,
+            "doc_count": 0
+          },
+          {
+            "key": 2014,
+            "doc_count": 0
+          },
+          {
+            "key": 2016,
+            "doc_count": 0
+          },
+          {
+            "key": 2018,
+            "doc_count": 0
+          },
+          {
+            "key": 2020,
+            "doc_count": 0
+          },
+          {
+            "key": 2022,
+            "doc_count": 0
+          }
+        ]
+      }
+    },
+    "Başlangıç_Yılı_Sayı15": {
+      "doc_count": 1131,
+      "begindate_year_count": {
+        "value": 0
+      },
+      "begindate_year": {
+        "doc_count_error_upper_bound": 0,
+        "sum_other_doc_count": 0,
+        "buckets": []
+      }
+    },
+    "Ana Bilim Dalı32": {
+      "doc_count": 1131,
+      "programname_primary.keyword_count": {
+        "value": 285
+      },
+      "programname_primary.keyword": {
+        "doc_count_error_upper_bound": 13,
+        "sum_other_doc_count": 983,
+        "buckets": [
+          {
+            "key": "Anesteziyoloji ve Reanimasyon Anabilim Dalı",
+            "doc_count": 18
+          },
+          {
+            "key": "Ortopedi ve Travmatoloji Anabilim Dalı",
+            "doc_count": 16
+          },
+          {
+            "key": "Radyoloji Anabilim Dalı",
+            "doc_count": 15
+          },
+          {
+            "key": "İç Hastalıkları Anabilim Dalı",
+            "doc_count": 13
+          },
+          {
+            "key": "Kardiyoloji Anabilim Dalı",
+            "doc_count": 11
+          }
+        ]
+      }
+    },
+    "Araştırmacılar22": {
+      "doc_count": 1131,
+      "reference_primary.RightsOwners.FormattedName.keyword": {
+        "doc_count_error_upper_bound": 0,
+        "sum_other_doc_count": 0,
+        "buckets": []
+      },
+      "reference_primary.RightsOwners.FormattedName.keyword_count": {
+        "value": 0
+      }
+    },
+    "Başlangıç_Yılı_Terim14": {
+      "doc_count": 1131,
+      "begindate_year_count": {
+        "value": 0
+      },
+      "begindate_year": {
+        "doc_count_error_upper_bound": 0,
+        "sum_other_doc_count": 0,
+        "buckets": []
+      }
+    }
+  }
+}
