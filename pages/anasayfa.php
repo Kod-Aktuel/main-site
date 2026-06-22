@@ -1,29 +1,73 @@
+<?php
+require_once __DIR__.'/../settings/sliders.php';
+
+$heroSliders = kodaktuelHeroSliders();
+?>
+
 <!--hero section start-->
 <section class="hero-it-solution hero-nine-bg ptb-120" style="background: url('/assets/img/hero-9-img.png')no-repeat center center">
     <div class="container">
-        <div class="row align-items-center">
-            <div class="col-lg-6 col-md-10">
-                <div class="hero-content-wrap mt-5 mt-lg-0 mt-xl-0">
-                    <h1 class="fw-bold display-5">Kod Aktüel</h1>
-                    <h4 class="display-10">Profesyonel Yazılım Evi</h4>
-                    <p class="lead">
-                        Güçlü Web Çözümleriyle Dijital Dünyada Öne Çıkın.
-                    </p>
+        <div id="kodaktuelHeroSlider" class="carousel slide carousel-fade" data-bs-ride="carousel" data-bs-interval="6500">
+            <?php if (count($heroSliders) > 1): ?>
+                <div class="carousel-indicators">
+                    <?php foreach ($heroSliders as $index => $slider): ?>
+                        <button
+                            type="button"
+                            data-bs-target="#kodaktuelHeroSlider"
+                            data-bs-slide-to="<?= $index ?>"
+                            class="<?= $index === 0 ? 'active' : '' ?>"
+                            aria-current="<?= $index === 0 ? 'true' : 'false' ?>"
+                            aria-label="Slider <?= $index + 1 ?>"
+                        ></button>
+                    <?php endforeach; ?>
                 </div>
-            </div>
-            <div class="col-lg-6">
-                <div class="hero-img position-relative mt-5 mt-lg-0">
-                    <img src="/assets/imgs/banner_image.png" alt="hero hero-it-solution " class="img-fluid" />
-                    <div class="dots">
-                        <img src="/assets/img/banner_dot.png" alt="dot" class="dot-1" />
-                        <img src="/assets/img/banner_dot.png" alt="dot" class="dot-2" />
+            <?php endif; ?>
+
+            <div class="carousel-inner">
+                <?php foreach ($heroSliders as $index => $slider): ?>
+                    <div class="carousel-item <?= $index === 0 ? 'active' : '' ?>">
+                        <div class="row align-items-center">
+                            <div class="col-lg-6 col-md-10">
+                                <div class="hero-content-wrap mt-5 mt-lg-0 mt-xl-0">
+                                    <h1 class="fw-bold display-5"><?= e($slider['title']) ?></h1>
+                                    <p class="lead">
+                                        <?= nl2br(e($slider['description'])) ?>
+                                    </p>
+                                    <?php if (! empty($slider['buttonText']) && ! empty($slider['buttonUrl'])): ?>
+                                        <a href="<?= e($slider['buttonUrl']) ?>" class="btn btn-primary mt-3">
+                                            <?= e($slider['buttonText']) ?>
+                                        </a>
+                                    <?php endif; ?>
+                                </div>
+                            </div>
+                            <div class="col-lg-6">
+                                <div class="hero-img position-relative mt-5 mt-lg-0">
+                                    <img src="<?= e($slider['imageUrl']) ?>" alt="<?= e($slider['imageAlt']) ?>" class="img-fluid" />
+                                    <div class="dots">
+                                        <img src="/assets/img/banner_dot.png" alt="dot" class="dot-1" />
+                                        <img src="/assets/img/banner_dot.png" alt="dot" class="dot-2" />
+                                    </div>
+                                    <div class="bubble">
+                                        <span class="bubble-1"></span>
+                                        <span class="bubble-2"></span>
+                                    </div>
+                                </div>
+                            </div>
+                        </div>
                     </div>
-                    <div class="bubble">
-                        <span class="bubble-1"></span>
-                        <span class="bubble-2"></span>
-                    </div>
-                </div>
+                <?php endforeach; ?>
             </div>
+
+            <?php if (count($heroSliders) > 1): ?>
+                <button class="carousel-control-prev" type="button" data-bs-target="#kodaktuelHeroSlider" data-bs-slide="prev">
+                    <span class="carousel-control-prev-icon" aria-hidden="true"></span>
+                    <span class="visually-hidden">Önceki</span>
+                </button>
+                <button class="carousel-control-next" type="button" data-bs-target="#kodaktuelHeroSlider" data-bs-slide="next">
+                    <span class="carousel-control-next-icon" aria-hidden="true"></span>
+                    <span class="visually-hidden">Sonraki</span>
+                </button>
+            <?php endif; ?>
         </div>
     </div>
 </section>
